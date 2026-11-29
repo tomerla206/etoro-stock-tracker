@@ -1,2 +1,2 @@
-WALLb.ST	Wallenstam AB	41.34				NOFAQ	TRADEABLE
-WIHL.ST	Wihlborgs Fastigheter AB	74.30				NOFAQ	TRADEABLE
+WALLb.ST	Wallenstam AB	41.82				NOFAQ	TRADEABLE
+WIHL.ST	Wihlborgs Fastigheter AB	77.05				NOFAQ	TRADEABLE

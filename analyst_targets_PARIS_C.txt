@@ -1,30 +1,30 @@
-CA.PA	Carrefour SA	13.81	16.10	17.23	18.35	OK	TRADEABLE
-CAF.PA	Caiss Regio Credi Agric Mutuel Paris Idf	89.86				NOFAQ	TRADEABLE
-CAP.PA	Capgemini SE	121.00	135.00	135.00	135.00	OK	TRADEABLE
-CARM.PA	Carmila SA	15.68				NOFAQ	TRADEABLE
-CAT31.PA	Caisse Regionale De Credit Agricole Mutuel Toulouse 31	96.50				NOFAQ	TRADEABLE
-CBOT.PA	Cbo Territoria SA	3.67				NOFAQ	TRADEABLE
+CA.PA	Carrefour SA	13.84	16.10	17.23	18.35	OK	TRADEABLE
+CAF.PA	Caiss Regio Credi Agric Mutuel Paris Idf	89.92				NOFAQ	TRADEABLE
+CAP.PA	Capgemini SE	121.75	135.00	135.00	135.00	OK	TRADEABLE
+CARM.PA	Carmila SA	15.70				NOFAQ	TRADEABLE
+CAT31.PA	Caisse Regionale De Credit Agricole Mutuel Toulouse 31	96.22				NOFAQ	TRADEABLE
+CBOT.PA	Cbo Territoria SA	3.69				NOFAQ	TRADEABLE
 CBSM.PA	Soc Centrale Bois Scieries Manche SA	8.60				NOFAQ	TRADEABLE
 CCN.PA	Caisse Regionale de Credit Agricole Mutuel de Normandie Seine SC	117.50				NOFAQ	TRADEABLE
-CDA.PA	Compagnie des Alpes SA	19.50				NOFAQ	TRADEABLE
-CDI.PA	Christian Dior	432.80				NOFAQ	TRADEABLE
-CEN.PA	Groupe Crit SA	48.80				NOFAQ	TRADEABLE
-CIV.PA	Caisse regionale de Credit Agricole Mutuel dIlle-et-Vilaine	94.20				NOFAQ	TRADEABLE
-CMO.PA	Credit Agricole du Morbihan SC	93.20				NOFAQ	TRADEABLE
-CNDF.PA	Caisse Reg Credit Agric Mut Nord France	23.84				NOFAQ	TRADEABLE
+CDA.PA	Compagnie des Alpes SA	19.18				NOFAQ	TRADEABLE
+CDI.PA	Christian Dior	431.00				NOFAQ	TRADEABLE
+CEN.PA	Groupe Crit SA	49.10				NOFAQ	TRADEABLE
+CIV.PA	Caisse regionale de Credit Agricole Mutuel dIlle-et-Vilaine	96.50				NOFAQ	TRADEABLE
+CMO.PA	Credit Agricole du Morbihan SC	94.11				NOFAQ	TRADEABLE
+CNDF.PA	Caisse Reg Credit Agric Mut Nord France	24.43				NOFAQ	TRADEABLE
 CO.PA	Casino Guichard Perrachon SA	0.09				NOFAQ	TRADEABLE
-COFA.PA	Coface SA	15.93				NOFAQ	TRADEABLE
-COH.PA	Coheris SA	7.30				NOFAQ	TRADEABLE
-COTY.PA	Coty Inc	4.00	2.28	3.09	4.11	OK	TRADEABLE
-COV.PA	Covivio SA	43.84	60.00	60.00	60.00	OK	TRADEABLE
-COVH.PA	Covivio Hotels SCA	19.80				NOFAQ	TRADEABLE
-CRAP.PA	Credit Agricole Alpes Provence	108.10				NOFAQ	TRADEABLE
-CRAV.PA	Caisse Regionale De Credit Agricole Mutuel Atlantique Vendee	103.00				NOFAQ	TRADEABLE
-CRBP2.PA	Caisse Regionale de Credit Agricole Mutuel Brie Picardie	29.50				NOFAQ	TRADEABLE
-CRI.PA	Chargeurs SA	7.25				NOFAQ	TRADEABLE
-CRLA.PA	Caisse Regionale de Credit Agricole Mutuel du Languedoc	61.62				NOFAQ	TRADEABLE
-CRLO.PA	Cr Credit Agricole Mutuel Loire Hte Loir	82.06				NOFAQ	TRADEABLE
-CRSU.PA	Caisse Regionale De Credit Agricole Mutuel Sud Rhone Alpes	161.00				NOFAQ	TRADEABLE
-CRTO.PA	Caisse Reg Cred Agric Mut Tourain Poitou	100.02				NOFAQ	TRADEABLE
-CS.PA	AXA Group	45.72	49.50	57.00	77.00	OK	TRADEABLE
-CVX.PA	Carvolix SA	4.59				NOFAQ	TRADEABLE
+COFA.PA	Coface SA	15.85				NOFAQ	TRADEABLE
+COH.PA	Coheris SA	7.02				NOFAQ	TRADEABLE
+COTY.PA	Coty Inc	4.02	2.28	3.09	4.11	OK	TRADEABLE
+COV.PA	Covivio SA	43.62	60.00	60.00	60.00	OK	TRADEABLE
+COVH.PA	Covivio Hotels SCA	20.00				NOFAQ	TRADEABLE
+CRAP.PA	Credit Agricole Alpes Provence	106.40				NOFAQ	TRADEABLE
+CRAV.PA	Caisse Regionale De Credit Agricole Mutuel Atlantique Vendee	103.76				NOFAQ	TRADEABLE
+CRBP2.PA	Caisse Regionale de Credit Agricole Mutuel Brie Picardie	30.20				NOFAQ	TRADEABLE
+CRI.PA	Chargeurs SA	7.44				NOFAQ	TRADEABLE
+CRLA.PA	Caisse Regionale de Credit Agricole Mutuel du Languedoc	61.36				NOFAQ	TRADEABLE
+CRLO.PA	Cr Credit Agricole Mutuel Loire Hte Loir	83.87				NOFAQ	TRADEABLE
+CRSU.PA	Caisse Regionale De Credit Agricole Mutuel Sud Rhone Alpes	161.50				NOFAQ	TRADEABLE
+CRTO.PA	Caisse Reg Cred Agric Mut Tourain Poitou	99.50				NOFAQ	TRADEABLE
+CS.PA	AXA Group	45.86	49.50	57.00	77.00	OK	TRADEABLE
+CVX.PA	Carvolix SA	4.70				NOFAQ	TRADEABLE

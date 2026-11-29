@@ -5,6 +5,6 @@ PMV.ASX	Premier Investments Limited	13.98	11.50	12.40	13.30	OK	TRADEABLE
 PNI.ASX	Pinnacle Investment Management Group Limited	15.04	22.62	22.62	22.62	OK	TRADEABLE
 PNV.ASX	PolyNovo Limited	0.80				NOFAQ	TRADEABLE
 PPT.ASX	Perpetual Limited	18.37	16.80	16.90	17.00	OK	TRADEABLE
-PRU.ASX	Perseus Mining Limited	6.20	7.85	8.55	9.25	OK	TRADEABLE
+PRU.ASX	Perseus Mining Limited	6.20	6.20	7.77	9.25	OK	TRADEABLE
 PWH.ASX	Pwr Holdings Ltd	11.65	11.25	12.40	12.90	OK	TRADEABLE
 PXA.ASX	PEXA Group Limited	6.46	7.03	7.64	8.25	OK	TRADEABLE

@@ -2,7 +2,7 @@
 
 Done: 2731 / 2731
 
-Elapsed: 1.1 min | Rate: 42.98/s | ETA: 0.0 min
+Elapsed: 0.5 min | Rate: 96.74/s | ETA: 0.0 min
 
-Updated: 2700
-No data: 31
+Updated: 2699
+No data: 32

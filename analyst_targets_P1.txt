@@ -1,5 +1,5 @@
 PAA	Plains All American Pipeline LP	23.66	25.00	27.09	31.00	OK	TRADEABLE
-PAAS	Pan American Silver Corp	34.98	35.00	53.25	80.00	OK	TRADEABLE
+PAAS	Pan American Silver Corp	34.98	35.00	51.20	80.00	OK	TRADEABLE
 PACB	Pacific Biosciences of California Inc	1.59	2.00	2.67	3.00	OK	TRADEABLE
 PAGP	Plains GP Holdings LP	25.59	25.00	27.63	30.00	OK	TRADEABLE
 PAHC	Phibro Animal Health Corporation	34.22	55.00	55.00	55.00	OK	TRADEABLE
@@ -36,7 +36,7 @@ PFIS	Peoples Financial Services	70.41				NOFAQ	TRADEABLE
 PFLT	PennantPark Floating Rate Capital Ltd	6.58	8.00	9.17	10.50	OK	TRADEABLE
 PGC	Peapack-Gladstone Financial Corporation	44.14	57.00	57.50	58.00	OK	TRADEABLE
 PGNY	Progyny Inc	36.41	35.00	36.17	38.00	OK	TRADEABLE
-PGY	Pagaya Technologies Ltd	14.93	26.00	30.33	38.00	OK	TRADEABLE
+PGY	Pagaya Technologies Ltd	14.93	26.00	31.75	38.00	OK	TRADEABLE
 PHAT	Phathom Pharmaceuticals Inc	5.59	7.50	16.10	26.00	OK	TRADEABLE
 PHUN	Phunware Inc	1.50				NOFAQ	TRADEABLE
 PHVS	Pharvaris NV	34.42	44.00	61.27	79.00	OK	TRADEABLE
