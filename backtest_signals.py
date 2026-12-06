@@ -56,6 +56,7 @@ Run: python backtest_signals.py
 Result: BACKTEST_RESULTS.md
 """
 
+from score_history import history_lines, open_history  # archive months too (2026-12-06 split)
 from collections import defaultdict
 from pathlib import Path
 
@@ -87,7 +88,7 @@ def load_history():
     by_ticker = defaultdict(list)
     if not HISTORY_FILE.exists():
         return by_ticker
-    with open(HISTORY_FILE, encoding="utf-8") as fh:
+    with open_history(HISTORY_FILE) as fh:
         for line in fh:
             line = line.rstrip("\n")
             if not line.strip():

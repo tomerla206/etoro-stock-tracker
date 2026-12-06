@@ -1,4 +1,4 @@
-"""
+﻿"""
 SCORE HISTORY - appends a dated snapshot of every ticker's Score AND
 Secondary Score - including each score's individual component points, not
 just the totals - (+ the price they were computed against) to
@@ -39,10 +39,13 @@ Secondary Score's totals, not an independent set of signals).
 """
 
 import datetime
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-HISTORY_FILE = ROOT / "score_history.tsv"
+HISTORY_FILE = ROOT / "score_history.tsv"            # the newest KEEP_DAYS days only
+ARCHIVE_DIR = ROOT / "score_history_archive"         # older days, one file per month (each well under 100MB)
+KEEP_DAYS = 30
 
 HISTORY_COLUMNS = [
     "date", "ticker", "price",
@@ -195,6 +198,58 @@ def load_prices():
     return data
 
 
+def archive_old_days(by_date):
+    """Moves every day but the newest KEEP_DAYS out of by_date into the monthly archive files (2026-12-06:
+    one file passed GitHub's 100MB limit and every push failed). Merged by date, so re-runs never duplicate."""
+    old = sorted(by_date)[:-KEEP_DAYS]
+    by_month = {}
+    for d in old:
+        by_month.setdefault(d[:7], []).append(d)
+    for month, days in by_month.items():
+        path = ARCHIVE_DIR / f"score_history_{month}.tsv"
+        rows = {}
+        if path.exists():
+            for line in path.read_text(encoding="utf-8").splitlines():
+                parts = line.split("\t")
+                if len(parts) == len(HISTORY_COLUMNS):
+                    rows.setdefault(parts[0], {})[parts[1]] = line
+        for d in days:
+            rows[d] = by_date.pop(d)
+        ARCHIVE_DIR.mkdir(exist_ok=True)
+        tmp = path.with_suffix(".tmp")
+        with open(tmp, "w", encoding="utf-8") as f:
+            for d in sorted(rows):
+                for t in sorted(rows[d]):
+                    f.write(rows[d][t] + "\n")
+        os.replace(tmp, path)
+
+
+def history_lines(path=None):
+    """Every score-history line, oldest first: the monthly archive files, then the recent file. Readers that
+    need more than the last KEEP_DAYS days use this instead of reading score_history.tsv alone."""
+    root = Path(path).parent if path else ROOT
+    archive = root / ARCHIVE_DIR.name
+    files = sorted(archive.glob("score_history_*.tsv")) if archive.is_dir() else []
+    files.append(root / HISTORY_FILE.name)
+    for f in files:
+        if f.exists():
+            with open(f, encoding="utf-8") as fh:
+                for line in fh:
+                    yield line.rstrip("\n")
+
+
+class open_history:
+    """Drop-in for `with open(score_history.tsv) as f: for line in f` that also reads the archive months."""
+    def __init__(self, path=None):
+        self.path = path
+
+    def __enter__(self):
+        return (line + "\n" for line in history_lines(self.path))
+
+    def __exit__(self, *exc):
+        return False
+
+
 def load_existing_history():
     """date -> {ticker: line}, so today's rows can be replaced wholesale
     instead of appended blindly (idempotent re-runs)."""
@@ -240,12 +295,13 @@ def main():
         line = "\t".join(str(row.get(col, "")) for col in HISTORY_COLUMNS)
         by_date[today][ticker] = line
 
+    total_days = len(by_date)
+    archive_old_days(by_date)
     with open(HISTORY_FILE, "w", encoding="utf-8") as f:
         for date in sorted(by_date):
             for ticker in sorted(by_date[date]):
                 f.write(by_date[date][ticker] + "\n")
 
-    total_days = len(by_date)
     print(f"Score history: wrote {len(all_tickers)} rows for {today} "
           f"({total_days} distinct day(s) of history so far in {HISTORY_FILE.name})")
 
