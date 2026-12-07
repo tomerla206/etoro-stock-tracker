@@ -1,39 +1,39 @@
-00001.HK	CK Hutchison Holdings Ltd	64.55				NOFAQ	TRADEABLE
-00002.HK	CLP Holdings Ltd	78.35				NOFAQ	TRADEABLE
-00006.HK	Power Assets Holdings Ltd	64.55				NOFAQ	TRADEABLE
-00016.HK	Sun Hung Kai Properties Ltd	109.10				NOFAQ	TRADEABLE
-00017.HK	New World Development Co Ltd	1.78				NOFAQ	TRADEABLE
-00019.HK	Swire Pacific Ltd	106.10				NOFAQ	TRADEABLE
-00027.HK	Galaxy Entertainment Group Ltd	33.50				NOFAQ	TRADEABLE
-00066.HK	MTR Corp Ltd	31.82				NOFAQ	TRADEABLE
-00135.HK	Kunlun Energy Co Ltd	7.51				NOFAQ	TRADEABLE
-00175.HK	Geely Automobile Holdings Ltd	13.09				NOFAQ	TRADEABLE
-00241.HK	Alibaba Health Information Tec	2.74				NOFAQ	TRADEABLE
-00257.HK	China Everbright Environment Group Ltd	5.20				NOFAQ	TRADEABLE
-00268.HK	Kingdee International Software	8.05				NOFAQ	TRADEABLE
-00285.HK	BYD Electronic International	19.09				NOFAQ	TRADEABLE
-00322.HK	Tingyi Cayman Islands Holding	13.00				NOFAQ	TRADEABLE
-00384.HK	China Gas Holdings Ltd	5.07				NOFAQ	TRADEABLE
-00388.HK	Hong Kong Exchanges & Clearing	368.60				NOFAQ	TRADEABLE
-00763.HK	ZTE Corp	18.53				NOFAQ	TRADEABLE
-00857.HK	PetroChina Co Ltd	9.57				NOFAQ	TRADEABLE
-00880.HK	SJM Holdings Ltd	0.92				NOFAQ	TRADEABLE
-00966.HK	China Taiping Insurance Holdin	17.78				NOFAQ	TRADEABLE
-00981.HK	Semiconductor Manufacturing International Corporation	54.75				NOFAQ	NOT_TRADEABLE
-01055.HK	China Southern Airlines Co Ltd	2.63				NOFAQ	TRADEABLE
-01093.HK	CSPC Pharmaceutical Group Ltd	8.14				NOFAQ	TRADEABLE
-01113.HK	CK Asset Holdings Ltd	48.90				NOFAQ	TRADEABLE
-01114.HK	Brilliance China Automotive	1.56				NOFAQ	TRADEABLE
-01128.HK	Wynn Macau Ltd	4.04				NOFAQ	TRADEABLE
-01177.HK	Sino Biopharmaceutical Ltd	5.78				NOFAQ	TRADEABLE
-01211.HK	BYD Co Ltd	57.80				NOFAQ	TRADEABLE
-01336.HK	New China Life Insurance Co Ltd	37.20				NOFAQ	TRADEABLE
-01928.HK	Sands China Ltd	10.51				NOFAQ	TRADEABLE
-02018.HK	AAC Technologies Holdings Inc	34.56				NOFAQ	TRADEABLE
-02020.HK	ANTA Sports Products Ltd	83.45				NOFAQ	TRADEABLE
-02196.HK	Shanghai Fosun Pharmaceutical	15.31				NOFAQ	TRADEABLE
-02269.HK	Wuxi Biologics Cayman Inc	44.34				NOFAQ	TRADEABLE
-02313.HK	Shenzhou International Group	42.70				NOFAQ	TRADEABLE
-02319.HK	China Mengniu Dairy Co Ltd	21.40				NOFAQ	TRADEABLE
-02382.HK	Sunny Optical Technology Group	67.05				NOFAQ	TRADEABLE
-02386.HK	Sinopec Engineering Group Co	5.63				NOFAQ	TRADEABLE
+00001.HK	CK Hutchison Holdings Ltd	66.30				NOFAQ	TRADEABLE
+00002.HK	CLP Holdings Ltd	79.30				NOFAQ	TRADEABLE
+00006.HK	Power Assets Holdings Ltd	67.75				NOFAQ	TRADEABLE
+00016.HK	Sun Hung Kai Properties Ltd	109.50				NOFAQ	TRADEABLE
+00017.HK	New World Development Co Ltd	2.04				NOFAQ	TRADEABLE
+00019.HK	Swire Pacific Ltd	107.20				NOFAQ	TRADEABLE
+00027.HK	Galaxy Entertainment Group Ltd	32.48				NOFAQ	TRADEABLE
+00066.HK	MTR Corp Ltd	31.02				NOFAQ	TRADEABLE
+00135.HK	Kunlun Energy Co Ltd	7.45				NOFAQ	TRADEABLE
+00175.HK	Geely Automobile Holdings Ltd	12.03				NOFAQ	TRADEABLE
+00241.HK	Alibaba Health Information Tec	2.67				NOFAQ	TRADEABLE
+00257.HK	China Everbright Environment Group Ltd	5.16				NOFAQ	TRADEABLE
+00268.HK	Kingdee International Software	7.46				NOFAQ	TRADEABLE
+00285.HK	BYD Electronic International	17.54				NOFAQ	TRADEABLE
+00322.HK	Tingyi Cayman Islands Holding	13.34				NOFAQ	TRADEABLE
+00384.HK	China Gas Holdings Ltd	4.86				NOFAQ	TRADEABLE
+00388.HK	Hong Kong Exchanges & Clearing	363.40				NOFAQ	TRADEABLE
+00763.HK	ZTE Corp	18.39				NOFAQ	TRADEABLE
+00857.HK	PetroChina Co Ltd	9.65				NOFAQ	TRADEABLE
+00880.HK	SJM Holdings Ltd	0.84				NOFAQ	TRADEABLE
+00966.HK	China Taiping Insurance Holdin	16.85				NOFAQ	TRADEABLE
+00981.HK	Semiconductor Manufacturing International Corporation	51.85				NOFAQ	NOT_TRADEABLE
+01055.HK	China Southern Airlines Co Ltd	2.65				NOFAQ	TRADEABLE
+01093.HK	CSPC Pharmaceutical Group Ltd	8.59				NOFAQ	TRADEABLE
+01113.HK	CK Asset Holdings Ltd	49.44				NOFAQ	TRADEABLE
+01114.HK	Brilliance China Automotive	1.53				NOFAQ	TRADEABLE
+01128.HK	Wynn Macau Ltd	3.74				NOFAQ	TRADEABLE
+01177.HK	Sino Biopharmaceutical Ltd	6.13				NOFAQ	TRADEABLE
+01211.HK	BYD Co Ltd	55.80				NOFAQ	TRADEABLE
+01336.HK	New China Life Insurance Co Ltd	34.36				NOFAQ	TRADEABLE
+01928.HK	Sands China Ltd	9.86				NOFAQ	TRADEABLE
+02018.HK	AAC Technologies Holdings Inc	33.78				NOFAQ	TRADEABLE
+02020.HK	ANTA Sports Products Ltd	80.60				NOFAQ	TRADEABLE
+02196.HK	Shanghai Fosun Pharmaceutical	15.19				NOFAQ	TRADEABLE
+02269.HK	Wuxi Biologics Cayman Inc	45.72				NOFAQ	TRADEABLE
+02313.HK	Shenzhou International Group	42.22				NOFAQ	TRADEABLE
+02319.HK	China Mengniu Dairy Co Ltd	22.56				NOFAQ	TRADEABLE
+02382.HK	Sunny Optical Technology Group	62.50				NOFAQ	TRADEABLE
+02386.HK	Sinopec Engineering Group Co	5.80				NOFAQ	TRADEABLE
