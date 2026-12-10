@@ -1,9 +1,9 @@
-TAH.ASX	Tabcorp Holdings Limited	0.82	1.07	1.07	1.07	OK	TRADEABLE
-TCL.ASX	Transurban Group	15.15	13.07	13.75	14.30	OK	TRADEABLE
-TLC.ASX	The Lottery Corporation Limited	5.66	4.50	5.25	6.00	OK	TRADEABLE
-TLS.ASX	Telstra Group Ltd	5.26	4.60	5.03	5.30	OK	TRADEABLE
-TLX.ASX	Telix Pharmaceuticals Limited	13.18	21.00	26.58	31.50	OK	TRADEABLE
-TNE.ASX	Technology One Limited	31.44	32.00	36.67	40.00	OK	TRADEABLE
-TPG.ASX	TPG Telecom Limited	4.30	3.40	3.96	4.30	OK	TRADEABLE
-TPW.ASX	Temple & Webster Group Ltd	6.34	5.30	7.15	9.00	OK	TRADEABLE
-TWE.ASX	Treasury Wine Estates Limited	6.37	5.30	5.99	6.95	OK	TRADEABLE
+TAH.ASX	Tabcorp Holdings Limited	0.80	1.07	1.07	1.07	OK	TRADEABLE
+TCL.ASX	Transurban Group	15.05	13.07	13.75	14.30	OK	TRADEABLE
+TLC.ASX	The Lottery Corporation Limited	5.64	4.50	5.25	6.00	OK	TRADEABLE
+TLS.ASX	Telstra Group Ltd	5.22	4.60	5.07	5.30	OK	TRADEABLE
+TLX.ASX	Telix Pharmaceuticals Limited	13.08	21.00	26.38	31.50	OK	TRADEABLE
+TNE.ASX	Technology One Limited	31.32	32.00	36.67	40.00	OK	TRADEABLE
+TPG.ASX	TPG Telecom Limited	4.26	3.40	4.01	4.30	OK	TRADEABLE
+TPW.ASX	Temple & Webster Group Ltd	6.33	5.30	7.15	9.00	OK	TRADEABLE
+TWE.ASX	Treasury Wine Estates Limited	6.36	5.30	5.99	6.95	OK	TRADEABLE

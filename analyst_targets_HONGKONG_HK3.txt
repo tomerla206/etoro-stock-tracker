@@ -1,39 +1,39 @@
-1171.HK	Yanzhou Coal	11.26	10.00	10.00	10.00	OK	TRADEABLE
-1179.HK	H World Group Limited	41.80	54.00	54.00	54.00	OK	TRADEABLE
-1186.HK	China Railway Construction	3.66	5.50	5.50	5.50	OK	NOT_TRADEABLE
-1193.HK	China Resources Gas Group Ltd	16.01	21.69	21.69	21.69	OK	TRADEABLE
-12.HK	Henderson Land Development Co Ltd	28.96				NOFAQ	TRADEABLE
-1209.HK	China Resources Mixc Lifestyle Services Limited	37.94	45.12	48.85	53.30	OK	TRADEABLE
-1288.HK	Agricultural Bank of China	6.37	7.70	7.75	7.79	OK	TRADEABLE
-1299.HK	AIA Group Ltd	77.25	112.00	115.00	118.00	OK	TRADEABLE
-1308.HK	SITC International Holdings	43.84	36.10	47.66	53.40	OK	TRADEABLE
-1317.HK	China Maple Leaf Educational Systems Ltd	0.12				NOFAQ	TRADEABLE
-1318.HK	Mao Geping Cosmetics Co Ltd	50.60	70.44	82.89	102.81	OK	TRADEABLE
-1339.HK	People's Insurance Company (Group) of China	5.05	5.45	5.45	5.45	OK	TRADEABLE
-1347.HK	Hua Hong Grace Semiconductor Ltd	77.30	81.00	110.50	140.00	OK	TRADEABLE
-1359.HK	China Cinda Asset Management Co Ltd	0.81				NOFAQ	TRADEABLE
-1378.HK	China Hongqiao Group Ltd	17.14	26.30	26.30	26.30	OK	TRADEABLE
-1398.HK	Industrial And Commercial Bank of China	7.47	7.80	8.36	9.10	OK	TRADEABLE
-144.HK	China Merchants Port Holding	17.97				NOFAQ	TRADEABLE
-1456.HK	Guolian Minsheng Securities H	3.01				NOFAQ	TRADEABLE
-151.HK	Want Want China Holdings Ltd	2.32				NOFAQ	TRADEABLE
-1519.HK	J&T Global Express Ltd	9.09	10.50	12.36	13.60	OK	TRADEABLE
-1530.HK	3SBio Inc	15.10	17.80	26.29	34.78	OK	TRADEABLE
-1585.HK	Yadea Group Holdings Ltd	8.34	9.30	12.93	16.50	OK	TRADEABLE
-1618.HK	Metallurgical Corporation of China	1.25				NOFAQ	TRADEABLE
-1628.HK	Yuzhou Properties Co Ltd	0.07				NOFAQ	TRADEABLE
-1658.HK	Postal Savings Bank of China Co	5.35	6.30	6.30	6.30	OK	TRADEABLE
-168.HK	Tsingtao Brewery Company Limited	43.02				NOFAQ	TRADEABLE
-1698.HK	Tencent Music Entertainment	40.50	10.00	47.10	59.88	OK	TRADEABLE
-1766.HK	CRRC Corporation Limited	5.61				NOFAQ	TRADEABLE
-177.HK	Jiangsu Expressway Company Limited	10.66				NOFAQ	TRADEABLE
-1772.HK	Ganfeng Lithium Group Co L H	19.10	20.00	25.50	31.00	OK	TRADEABLE
-1776.HK	GF Securities Co Ltd	14.97				NOFAQ	TRADEABLE
-1787.HK	Shandong Gold Mining Co Ltd	17.35	21.20	21.20	21.20	OK	TRADEABLE
-1797.HK	Koolearn Technology Holding Ltd	26.32				NOFAQ	TRADEABLE
+1171.HK	Yanzhou Coal	11.35	10.00	10.00	10.00	OK	TRADEABLE
+1179.HK	H World Group Limited	42.56	54.00	54.00	54.00	OK	TRADEABLE
+1186.HK	China Railway Construction	3.73	5.50	5.50	5.50	OK	NOT_TRADEABLE
+1193.HK	China Resources Gas Group Ltd	16.10	21.69	21.69	21.69	OK	TRADEABLE
+12.HK	Henderson Land Development Co Ltd	29.66				NOFAQ	TRADEABLE
+1209.HK	China Resources Mixc Lifestyle Services Limited	39.22	45.12	48.85	53.30	OK	TRADEABLE
+1288.HK	Agricultural Bank of China	6.51	7.70	7.75	7.79	OK	TRADEABLE
+1299.HK	AIA Group Ltd	74.35	112.00	115.00	118.00	OK	TRADEABLE
+1308.HK	SITC International Holdings	41.50	36.10	47.66	53.40	OK	TRADEABLE
+1317.HK	China Maple Leaf Educational Systems Ltd	0.13				NOFAQ	TRADEABLE
+1318.HK	Mao Geping Cosmetics Co Ltd	53.45	70.44	82.89	102.81	OK	TRADEABLE
+1339.HK	People's Insurance Company (Group) of China	5.01	5.45	5.45	5.45	OK	TRADEABLE
+1347.HK	Hua Hong Grace Semiconductor Ltd	78.15	81.00	110.50	140.00	OK	TRADEABLE
+1359.HK	China Cinda Asset Management Co Ltd	0.82				NOFAQ	TRADEABLE
+1378.HK	China Hongqiao Group Ltd	16.87	26.30	26.30	26.30	OK	TRADEABLE
+1398.HK	Industrial And Commercial Bank of China	7.51	7.80	8.36	9.10	OK	TRADEABLE
+144.HK	China Merchants Port Holding	18.12				NOFAQ	TRADEABLE
+1456.HK	Guolian Minsheng Securities H	3.03				NOFAQ	TRADEABLE
+151.HK	Want Want China Holdings Ltd	2.38				NOFAQ	TRADEABLE
+1519.HK	J&T Global Express Ltd	9.20	10.50	12.36	13.60	OK	TRADEABLE
+1530.HK	3SBio Inc	15.07	17.80	26.29	34.78	OK	TRADEABLE
+1585.HK	Yadea Group Holdings Ltd	8.44	9.30	12.93	16.50	OK	TRADEABLE
+1618.HK	Metallurgical Corporation of China	1.26				NOFAQ	TRADEABLE
+1628.HK	Yuzhou Properties Co Ltd	0.08				NOFAQ	TRADEABLE
+1658.HK	Postal Savings Bank of China Co	5.32	6.30	6.30	6.30	OK	TRADEABLE
+168.HK	Tsingtao Brewery Company Limited	43.56				NOFAQ	TRADEABLE
+1698.HK	Tencent Music Entertainment	40.62	10.00	47.10	59.88	OK	TRADEABLE
+1766.HK	CRRC Corporation Limited	5.91				NOFAQ	TRADEABLE
+177.HK	Jiangsu Expressway Company Limited	10.56				NOFAQ	TRADEABLE
+1772.HK	Ganfeng Lithium Group Co L H	19.22	20.00	25.50	31.00	OK	TRADEABLE
+1776.HK	GF Securities Co Ltd	15.20				NOFAQ	TRADEABLE
+1787.HK	Shandong Gold Mining Co Ltd	17.31	21.20	21.20	21.20	OK	TRADEABLE
+1797.HK	Koolearn Technology Holding Ltd	27.64				NOFAQ	TRADEABLE
 1800.HK	China Communications Construction	2.87	3.45	3.45	3.45	OK	NOT_TRADEABLE
-1801.HK	Innovent Biologics Inc	91.20	128.00	133.31	138.63	OK	TRADEABLE
-1810.HK	Xiaomi Corp	24.80	26.02	30.51	35.00	OK	TRADEABLE
-1816.HK	CGN Power Co Ltd	3.33	3.80	4.12	4.30	OK	TRADEABLE
-1818.HK	Zhaojin Mining Industry H	16.91	16.50	27.24	37.77	OK	TRADEABLE
-1833.HK	Ping An Healthcare and Technology Co Ltd	4.69	8.30	8.30	8.30	OK	TRADEABLE
+1801.HK	Innovent Biologics Inc	92.85	128.00	133.31	138.63	OK	TRADEABLE
+1810.HK	Xiaomi Corp	24.28	26.02	30.51	35.00	OK	TRADEABLE
+1816.HK	CGN Power Co Ltd	3.32	3.80	4.12	4.30	OK	TRADEABLE
+1818.HK	Zhaojin Mining Industry H	16.36	16.50	27.24	37.77	OK	TRADEABLE
+1833.HK	Ping An Healthcare and Technology Co Ltd	4.76	8.30	8.30	8.30	OK	TRADEABLE

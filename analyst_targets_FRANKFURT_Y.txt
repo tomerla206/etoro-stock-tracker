@@ -1,2 +1,2 @@
-YOC.DE	Yoc AG	4.15				NOFAQ	TRADEABLE
-YSN.DE	Secunet Security Networks Aktiengesellschaft	230.50	245.00	245.00	245.00	OK	TRADEABLE
+YOC.DE	Yoc AG	4.10				NOFAQ	TRADEABLE
+YSN.DE	Secunet Security Networks Aktiengesellschaft	248.50	245.00	245.00	245.00	OK	TRADEABLE
