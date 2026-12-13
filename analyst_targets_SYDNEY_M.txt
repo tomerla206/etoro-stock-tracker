@@ -1,7 +1,7 @@
 MAQ.ASX	Macquarie Technology Group L	51.51	58.00	58.00	58.00	OK	TRADEABLE
 MFG.ASX	Magellan Financial Group Limited	7.79				NOFAQ	TRADEABLE
 MGR.ASX	Mirvac Group	1.88	1.80	2.04	2.48	OK	TRADEABLE
-MIN.ASX	Mineral Resources Limited	39.48	47.50	50.25	53.00	OK	TRADEABLE
+MIN.ASX	Mineral Resources Limited	39.48	45.00	49.00	53.00	OK	TRADEABLE
 MMS.ASX	Mcmillan Shakespeare Ltd	17.68	16.61	19.19	23.00	OK	TRADEABLE
 MND.ASX	Monadelphous Group Limited	34.00	34.00	36.17	38.50	OK	TRADEABLE
 MP1.ASX	Megaport Limited	12.76	25.00	27.92	34.70	OK	TRADEABLE

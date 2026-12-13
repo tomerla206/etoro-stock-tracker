@@ -1,5 +1,5 @@
 PAA	Plains All American Pipeline LP	23.51	25.00	27.09	31.00	OK	TRADEABLE
-PAAS	Pan American Silver Corp	34.62	36.00	51.40	80.00	OK	TRADEABLE
+PAAS	Pan American Silver Corp	34.62	36.00	50.60	80.00	OK	TRADEABLE
 PACB	Pacific Biosciences of California Inc	1.41	2.00	2.74	3.00	OK	TRADEABLE
 PAGP	Plains GP Holdings LP	25.19	25.00	27.63	30.00	OK	TRADEABLE
 PAHC	Phibro Animal Health Corporation	33.34	55.00	55.00	55.00	OK	TRADEABLE
