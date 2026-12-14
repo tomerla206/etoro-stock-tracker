@@ -1,15 +1,15 @@
-ADV	50	Moderate Buy
-ACAD	80	Strong Buy
-ACT	40	Moderate Sell
 AAPL	52	Moderate Buy
 AEVA	33	Moderate Buy
+ACAD	82	Strong Buy
 ABEO	100	Moderate Buy
+ACT	40	Moderate Sell
+ADV	50	Moderate Buy
 ADMA	50	Moderate Buy
-AGMB	100	Strong Buy
+AGMB	100	Moderate Buy
 ALCO	100	Moderate Buy
-ALHC	50	Moderate Buy
-ALMS	80	Strong Buy
 ALTO	100	Moderate Buy
+ALMS	83	Strong Buy
+ALHC	50	Moderate Buy
 AMLX	100	Strong Buy
 AMZN	97	Strong Buy
 ANIP	33	Moderate Buy
@@ -20,10 +20,10 @@ ARQQ	100	Moderate Buy
 ARXS	100	Strong Buy
 ASPS	100	Moderate Buy
 ATAI	90	Hold
-AUTL	100	Moderate Buy
 ATYR	100	Hold
-AXON	90	Strong Buy
+AUTL	100	Moderate Buy
 AVNW	100	Strong Buy
+AXON	90	Strong Buy
 AD.NV	75	Hold
 ARCAD.NV	100	Moderate Buy
 CSG.NV	100	Hold
@@ -43,7 +43,7 @@ BLTE	100	Strong Buy
 BNGO	100	Moderate Buy
 BRCB	50	Moderate Buy
 BTBT	100	Moderate Buy
-BVS	100	Moderate Buy
+BVS	100	Strong Buy
 BZUN	100	Moderate Buy
 CABA	100	Moderate Buy
 CALM	100	Hold
@@ -55,14 +55,14 @@ CECO	100	Strong Buy
 CERT	29	Moderate Buy
 CGEM	100	Strong Buy
 CHDN	100	Strong Buy
-CHTR	38	Hold
+CHTR	43	Hold
 CLBK	100	Moderate Buy
 CLMT	33	Moderate Buy
 CMCSA	44	Hold
 CNDT	100	Moderate Buy
 COCP	100	Moderate Buy
 COLL	75	Strong Buy
-CPB	29	Moderate Sell
+CPB	38	Moderate Sell
 CRDF	100	Moderate Buy
 CRNT	100	Moderate Buy
 CRTO	60	Moderate Buy
@@ -92,7 +92,7 @@ FMNB	100	Hold
 FOXF	100	Moderate Sell
 FRPT	33	Moderate Buy
 FSLY	43	Moderate Buy
-FUTU	67	Moderate Buy
+FUTU	75	Strong Buy
 0B2.DE	100	Moderate Buy
 8TRA.DE	40	Moderate Buy
 ADN1.DE	100	Hold
@@ -126,12 +126,12 @@ UN0.DE	100	Moderate Sell
 WAF.DE	100	Strong Buy
 WIB.DE	100	Hold
 GASS	100	Moderate Buy
-GDS	100	Moderate Buy
+GDS	50	Moderate Buy
 GENK	100	Moderate Buy
 GLOO	100	Moderate Buy
 GNLX	100	Moderate Buy
 GOOGL	90	Strong Buy
-GRAB	100	Moderate Buy
+GRAB	100	Strong Buy
 GRSD	100	Hold
 GSIT	100	Moderate Buy
 GYRE	100	Moderate Buy
@@ -181,7 +181,7 @@ IRON	100	Strong Buy
 ITG	100	Strong Buy
 JBHT	59	Moderate Buy
 JKHY	63	Moderate Buy
-KHC	86	Hold
+KHC	75	Hold
 KNSL	60	Hold
 KYMR	92	Strong Buy
 KE	75	Strong Buy
@@ -220,7 +220,7 @@ HAS.L	33	Hold
 HHPD.L	100	Moderate Buy
 HMSO.L	50	Moderate Buy
 HSX.L	67	Moderate Buy
-IAG.L	80	Moderate Buy
+IAG.L	83	Moderate Buy
 III.L	100	Moderate Buy
 JD.L	100	Hold
 LAND.L	75	Strong Buy
@@ -230,7 +230,7 @@ MGAM.L	40	Moderate Buy
 MNDI.L	50	Moderate Buy
 N91.L	100	Hold
 NWG.L	86	Strong Buy
-ONT.L	100	Moderate Buy
+ONT.L	100	Strong Buy
 PAG.L	100	Moderate Buy
 QLT.L	67	Moderate Buy
 REL.L	100	Strong Buy
@@ -241,7 +241,7 @@ SCT.L	100	Hold
 SEPL.L	100	Moderate Buy
 SGRO.L	100	Hold
 SNWS.L	100	Moderate Buy
-SRP.L	67	Moderate Buy
+SRP.L	100	Moderate Buy
 STJ.L	75	Hold
 SVT.L	100	Hold
 TLW.L	67	Moderate Buy
@@ -264,15 +264,15 @@ SRC.L	100	Hold
 TENG.L	100	Moderate Buy
 ULTP.L	100	Moderate Buy
 MANH	83	Strong Buy
-MAZE	89	Strong Buy
+MAZE	90	Strong Buy
 MBX	100	Strong Buy
 MCRI	33	Moderate Buy
-MEDP	33	Moderate Buy
-METC	50	Moderate Buy
+MEDP	38	Moderate Buy
+METC	33	Moderate Buy
 MGNI	100	Strong Buy
 MIRM	100	Strong Buy
 MLCO	100	Hold
-MMSI	80	Strong Buy
+MMSI	83	Strong Buy
 MNTK	100	Moderate Buy
 MPB	100	Strong Buy
 MRNA	71	Hold
@@ -280,6 +280,7 @@ MSEX	50	Moderate Buy
 MVST	100	Moderate Buy
 MZTI	75	Hold
 ENC.MC	100	Hold
+GEST.MC	100	Moderate Sell
 ITX.MC	100	Strong Buy
 MTS.MC	67	Moderate Buy
 REP.MC	50	Moderate Buy
@@ -298,7 +299,7 @@ NDAQ	92	Strong Buy
 NEXN	100	Strong Buy
 NKTX	100	Strong Buy
 NRIX	86	Strong Buy
-NTES	100	Moderate Buy
+NTES	67	Moderate Buy
 NTSK	83	Strong Buy
 NVMI	71	Moderate Buy
 NWSA	100	Moderate Buy
@@ -311,7 +312,7 @@ ADNT	67	Moderate Buy
 AER	100	Strong Buy
 AFL	50	Hold
 AGM	100	Moderate Buy
-AI	60	Moderate Sell
+AI	50	Moderate Sell
 AIZ	100	Strong Buy
 ALH	100	Strong Buy
 ALSN	50	Moderate Buy
@@ -320,8 +321,8 @@ AMN	50	Moderate Buy
 AMRX	100	Strong Buy
 AMX	50	Moderate Buy
 ANGX	100	Moderate Buy
-APD	100	Strong Buy
-AQN	33	Moderate Buy
+APD	80	Strong Buy
+AQN	29	Moderate Buy
 ARIS	100	Strong Buy
 ARX	75	Hold
 ASIX	100	Hold
@@ -355,7 +356,7 @@ CAT	58	Moderate Buy
 CBRE	100	Strong Buy
 CCI	50	Moderate Buy
 CDE	100	Strong Buy
-CF	50	Moderate Buy
+CF	44	Moderate Buy
 CHE	75	Strong Buy
 CI	73	Moderate Buy
 CLVT	50	Hold
@@ -378,10 +379,10 @@ DBD	100	Moderate Buy
 DCOM	100	Strong Buy
 DECK	56	Moderate Buy
 DG.US	60	Moderate Buy
-DINO	50	Moderate Buy
+DINO	45	Moderate Buy
 DLR	93	Strong Buy
 DOC	75	Hold
-DOW	60	Hold
+DOW	67	Hold
 DTE	60	Moderate Buy
 DX	100	Moderate Buy
 ED	56	Moderate Sell
@@ -389,9 +390,9 @@ EGP.US	71	Moderate Buy
 ELAN	100	Strong Buy
 EMA	50	Moderate Buy
 ENIC	100	Hold
-EPRT	75	Strong Buy
+EPRT	80	Strong Buy
 ERO	44	Moderate Buy
-ESI	50	Moderate Buy
+ESI	60	Moderate Buy
 ETD	100	Hold
 EVH	80	Strong Buy
 EW	100	Strong Buy
@@ -419,7 +420,7 @@ GXO	100	Strong Buy
 HAWK	100	Strong Buy
 HD	93	Strong Buy
 HG	100	Strong Buy
-HIMS	78	Hold
+HIMS	89	Hold
 HLIO	67	Moderate Buy
 HRB	0	Hold
 HTB	100	Moderate Buy
@@ -456,14 +457,14 @@ MAC	100	Strong Buy
 MCS.US	67	Moderate Buy
 MED.US	100	Hold
 MHK	63	Hold
-MKC/V	33	Moderate Buy
+MKC/V	50	Moderate Buy
 MMM	50	Moderate Buy
 MPLX.US	50	Moderate Buy
 MSGE	60	Moderate Buy
 MTD	50	Moderate Buy
 MUSA	83	Hold
 MYO	100	Strong Buy
-NBR	40	Moderate Buy
+NBR	75	Hold
 NGVC	100	Moderate Buy
 NIO	44	Moderate Buy
 NMAX	100	Moderate Buy
@@ -481,18 +482,18 @@ OSG	100	Moderate Buy
 OWL	56	Moderate Buy
 PACK	100	Hold
 PARR	60	Moderate Buy
-PBF	75	Hold
+PBF	86	Hold
 PCOR	92	Strong Buy
 PEN	100	Hold
 PGR	43	Moderate Buy
 PHR	63	Moderate Buy
-PK	63	Hold
+PK	67	Hold
 PLGO	50	Hold
 PNC	73	Moderate Buy
 PPG	100	Strong Buy
 PRK	100	Hold
 PS	40	Moderate Sell
-PSTL	100	Moderate Buy
+PSTL	50	Moderate Buy
 PXED	40	Moderate Buy
 R	83	Strong Buy
 RBRK	95	Strong Buy
@@ -504,7 +505,7 @@ RLI	33	Moderate Buy
 RNG	40	Moderate Buy
 ROL	50	Hold
 RS	33	Moderate Sell
-RVLV	75	Strong Buy
+RVLV	60	Moderate Buy
 RYN	33	Moderate Buy
 SAH	50	Moderate Sell
 SBS	100	Moderate Buy
@@ -517,12 +518,12 @@ SOLV	33	Moderate Buy
 SPG	83	Hold
 SPXC	100	Strong Buy
 ST	67	Moderate Buy
-STLA.US	67	Moderate Sell
+STLA.US	83	Moderate Sell
 STVN	75	Hold
 SUPV.US	100	Hold
 SWX	50	Moderate Buy
 SYY	71	Moderate Buy
-TAP	40	Hold
+TAP	50	Moderate Sell
 TDC	75	Hold
 TE	100	Moderate Buy
 TEVA	100	Strong Buy
@@ -532,20 +533,20 @@ TMO	85	Strong Buy
 TOL	83	Strong Buy
 TPR	100	Strong Buy
 TRIN	100	Moderate Sell
-TRU.US	78	Strong Buy
-TSN	100	Strong Buy
+TRU.US	75	Strong Buy
+TSN	80	Strong Buy
 TU	67	Hold
 TXT	75	Hold
 UEC	71	Moderate Buy
 UIS	100	Strong Buy
 UNFI	60	Moderate Buy
 URG	100	Strong Buy
-USPH	50	Moderate Buy
+USPH	67	Moderate Buy
 VEEV	89	Strong Buy
 VICI	38	Moderate Buy
 VMI	100	Strong Buy
 VPG	100	Moderate Buy
-VSXY	83	Strong Buy
+VSXY	71	Moderate Buy
 VVV.US	40	Hold
 WAL	80	Strong Buy
 WD	100	Moderate Buy
@@ -596,7 +597,7 @@ MEDCL.PA	67	Moderate Buy
 MMT.PA	100	Hold
 NEX.PA	75	Strong Buy
 RMS.PA	40	Hold
-SOI.PA	100	Moderate Sell
+SOI.PA	0	Hold
 STMPA.PA	60	Moderate Buy
 TTE.PA	75	Strong Buy
 VK.PA	100	Strong Buy
@@ -605,7 +606,7 @@ QNT.US	100	Strong Buy
 QUIK	100	Moderate Buy
 RBC	100	Strong Buy
 RDNT	100	Strong Buy
-REG	67	Moderate Buy
+REG	71	Moderate Buy
 RGLD	40	Hold
 RIGL	50	Moderate Buy
 RLMD	100	Moderate Buy
@@ -615,7 +616,7 @@ RXT	100	Hold
 SANA	67	Moderate Buy
 SCSC	100	Hold
 SEIC	100	Strong Buy
-SFIX	100	Hold
+SFIX	50	Moderate Buy
 SGHT	60	Moderate Buy
 SHBI	50	Moderate Buy
 SHOO	80	Strong Buy
@@ -643,7 +644,7 @@ ASX.ASX	100	Hold
 BGA.ASX	67	Moderate Buy
 BPT.ASX	75	Hold
 BXB.ASX	100	Strong Buy
-CHC.ASX	40	Hold
+CHC.ASX	33	Hold
 CMM.ASX	100	Strong Buy
 CQE.ASX	100	Moderate Buy
 CWY.ASX	100	Hold
@@ -663,21 +664,21 @@ ORI.ASX	100	Strong Buy
 QBE.ASX	40	Moderate Buy
 RIC.ASX	100	Moderate Buy
 S32.ASX	33	Moderate Buy
-SGH.ASX	100	Hold
+SGH.ASX	50	Moderate Buy
 SIQ.ASX	33	Moderate Buy
 SUL.ASX	50	Moderate Buy
 TLS.ASX	60	Hold
 VAU.ASX	75	Strong Buy
 WAF.ASX	100	Moderate Buy
 WGX.ASX	100	Strong Buy
-WTC.ASX	64	Moderate Buy
+WTC.ASX	70	Moderate Buy
 TBBK	100	Moderate Buy
 TCMD	100	Moderate Buy
 TEAD	100	Moderate Buy
 TEM.US	58	Moderate Buy
 THFF	50	Moderate Buy
 TILE	100	Moderate Buy
-TLS	67	Moderate Buy
+TLS	60	Moderate Buy
 TNDM	60	Moderate Buy
 TREE.US	100	Moderate Buy
 TRVI	100	Strong Buy
@@ -712,42 +713,42 @@ ROP.ZU	44	Moderate Buy
 SLHN.ZU	50	Moderate Sell
 SREN.ZU	71	Moderate Sell
 VACN.ZU	50	Moderate Buy
-ABNB	67	Moderate Buy
-AAL	43	Moderate Buy
-ACB	33	Moderate Sell
 ACIW	67	Moderate Buy
+AAL	43	Moderate Buy
 ADP	36	Moderate Buy
-ALDX	100	Hold
+ABNB	67	Moderate Buy
+ACB	33	Moderate Sell
 AKAM	61	Moderate Buy
-ALNT	67	Moderate Buy
+ALDX	100	Hold
 ALKS	70	Moderate Buy
 ALVO	80	Moderate Buy
+ALNT	67	Moderate Buy
 AMPH	33	Moderate Sell
 ANAB	100	Strong Buy
 ANNX	100	Strong Buy
-APMD	100	Moderate Buy
 APEI	75	Strong Buy
+APMD	100	Moderate Buy
 AQST	100	Strong Buy
-ARGX	100	Strong Buy
 ARQT	100	Strong Buy
+ARGX	100	Strong Buy
 ASLE	100	Hold
 ASST	100	Moderate Buy
 ATAT	100	Moderate Buy
-AVAH	75	Strong Buy
-AUDC.US	100	Moderate Buy
 ATOM.US	100	Moderate Buy
+AUDC.US	100	Moderate Buy
+AVAH	100	Strong Buy
 AVO	100	Moderate Buy
 AXSM	93	Strong Buy
 ADYEN.NV	100	Strong Buy
-ASM.NV	100	Moderate Buy
-BESI.NV	67	Moderate Buy
+ASM.NV	100	Strong Buy
+BESI.NV	25	Hold
 CTPNV.NV	100	Moderate Buy
 PHIA.NV	100	Moderate Sell
 SBMO.NV	100	Moderate Buy
 BANR	75	Strong Buy
 BCPC	100	Moderate Buy
-BHF	100	Hold
 BEEM	100	Moderate Buy
+BHF	100	Hold
 BLFS	100	Hold
 BLZE	100	Strong Buy
 BNTX	77	Strong Buy
@@ -762,15 +763,15 @@ CCC.US	80	Hold
 CDNA	80	Strong Buy
 CEG	100	Strong Buy
 CEVA	100	Strong Buy
-CGNT	50	Moderate Buy
+CGNT	100	Moderate Buy
 CHEF	100	Strong Buy
 CHYM	86	Strong Buy
 CLBT	100	Strong Buy
 CME	38	Hold
 CNOB	100	Strong Buy
 CODX	100	Moderate Buy
-COLM	50	Hold
-CPRT	40	Hold
+COLM	60	Hold
+CPRT	60	Moderate Buy
 CRDO	92	Strong Buy
 CRNX	82	Hold
 CRUS	40	Hold
@@ -804,7 +805,7 @@ FSV	75	Strong Buy
 FWDI	100	Moderate Buy
 AAG.DE	100	Hold
 ADS.DE	57	Moderate Buy
-AIXA.DE	75	Moderate Buy
+AIXA.DE	60	Moderate Buy
 AT1.DE	50	Moderate Buy
 BAS.DE	75	Strong Buy
 BFSA.DE	67	Moderate Buy
@@ -822,14 +823,14 @@ HABA.DE	100	Moderate Buy
 HLE.DE	100	Hold
 IXX.DE	100	Moderate Buy
 KSB3.DE	100	Moderate Buy
-LEG.DE	100	Hold
 LPK.DE	100	Moderate Buy
+LEG.DE	100	Hold
 MUV2.DE	63	Hold
 NDA.DE	75	Hold
 NP5.DE	100	Moderate Buy
 PUM.DE	33	Hold
 QIA.DE	86	Hold
-RY4C.DE	86	Strong Buy
+RY4C.DE	88	Strong Buy
 SAX.DE	100	Moderate Buy
 SLYG.DE	100	Moderate Buy
 SRT.DE	100	Moderate Buy
@@ -841,23 +842,23 @@ GBDC	100	Strong Buy
 GDYN	100	Moderate Buy
 GH	100	Strong Buy
 GLBE	100	Moderate Buy
-GLPI	43	Moderate Buy
+GLPI	38	Moderate Buy
 GNTX	50	Moderate Sell
-GOSS	75	Strong Buy
+GOSS	60	Moderate Buy
 GRAL	50	Moderate Buy
 HAFC	33	Moderate Buy
 HBNC	100	Moderate Buy
 HDSN	100	Moderate Buy
 HIVE	100	Moderate Buy
-HNST	33	Moderate Sell
+HNST	50	Hold
 HOPE	100	Hold
 HQY	100	Strong Buy
-HSIC	50	Moderate Buy
+HSIC	57	Moderate Buy
 HTLD	50	Moderate Sell
 HWC	60	Moderate Buy
 0753.HK	0	Hold
 0939.HK	100	Strong Buy
-1024.HK	50	Moderate Buy
+1024.HK	33	Hold
 1099.HK	67	Moderate Buy
 1308.HK	60	Moderate Buy
 1378.HK	100	Moderate Buy
@@ -888,7 +889,7 @@ IQ.US	100	Moderate Buy
 IRTC	86	Strong Buy
 JBIO	100	Strong Buy
 JOYY	100	Moderate Buy
-KLAC	76	Strong Buy
+KLAC	78	Strong Buy
 KLIC	33	Moderate Buy
 KNSA	100	Strong Buy
 KIDS	100	Strong Buy
@@ -907,7 +908,7 @@ LYTS	100	Moderate Buy
 ABF.L	60	Moderate Sell
 AVON.L	50	Moderate Buy
 BARC.L	78	Strong Buy
-BHP.L	38	Moderate Buy
+BHP.L	43	Moderate Buy
 BNZL.L	50	Moderate Buy
 BRBY.L	25	Hold
 BYG.L	100	Moderate Sell
@@ -988,7 +989,7 @@ ENAV.MI	100	Moderate Buy
 GVS.MI	100	Hold
 NEXI.MI	100	Moderate Sell
 REY.MI	100	Moderate Buy
-STLAM.MI	67	Moderate Sell
+STLAM.MI	83	Moderate Sell
 TRN.MI	100	Hold
 NAMS	100	Strong Buy
 NBIX	78	Strong Buy
@@ -1000,7 +1001,7 @@ NSIT.US	100	Moderate Buy
 NTGR	100	Moderate Buy
 NUTX	100	Moderate Buy
 NVTS	60	Moderate Buy
-AA	50	Moderate Buy
+AA	43	Moderate Buy
 AAUC	100	Strong Buy
 ABR	67	Moderate Sell
 ACH.US	100	Hold
@@ -1026,7 +1027,7 @@ ATKR	100	Hold
 AU	83	Strong Buy
 AVTR	90	Hold
 AZUL	100	Moderate Buy
-BAC	81	Strong Buy
+BAC	80	Strong Buy
 BAP	100	Moderate Buy
 BBD	100	Hold
 BBW	100	Moderate Buy
@@ -1035,10 +1036,10 @@ BDX	43	Moderate Buy
 BG	100	Moderate Buy
 BHE	100	Moderate Buy
 BIPC	100	Moderate Sell
-BKR	93	Strong Buy
-BLDR	43	Moderate Buy
+BKR	92	Strong Buy
+BLDR	40	Moderate Buy
 BMI	75	Strong Buy
-BNS	60	Moderate Buy
+BNS	50	Moderate Buy
 BOOT	100	Strong Buy
 BRSP	100	Moderate Buy
 BSX.US	50	Moderate Buy
@@ -1050,7 +1051,7 @@ CBT	50	Moderate Sell
 CCJ	100	Strong Buy
 CFG	92	Strong Buy
 CIB	50	Moderate Buy
-CL	78	Strong Buy
+CL	80	Strong Buy
 CLW	100	Hold
 CMG	62	Moderate Buy
 CNA	100	Moderate Sell
@@ -1080,7 +1081,7 @@ DQ	50	Moderate Buy
 DTM	56	Moderate Buy
 DXC	80	Hold
 EDN	100	Moderate Buy
-EFX	77	Strong Buy
+EFX	75	Strong Buy
 EGY	100	Moderate Buy
 ELF	78	Strong Buy
 EMBJ	100	Strong Buy
@@ -1107,7 +1108,7 @@ GCO	100	Hold
 GEF	100	Hold
 GEV	73	Moderate Buy
 GGG	100	Hold
-GIS	71	Hold
+GIS	75	Hold
 GM	86	Strong Buy
 GOLF	100	Hold
 GPK	100	Hold
@@ -1120,7 +1121,7 @@ HDB	100	Moderate Buy
 HGTY	40	Moderate Buy
 HIPO	100	Hold
 HLLY	75	Strong Buy
-HP	60	Moderate Buy
+HP	67	Moderate Buy
 HRI	100	Strong Buy
 HTGC	67	Moderate Buy
 HUM	75	Strong Buy
@@ -1141,10 +1142,10 @@ KFY	67	Moderate Buy
 KLC	33	Hold
 KNF	71	Moderate Buy
 KOF	100	Hold
-KRG	100	Hold
+KRG	33	Moderate Buy
 KVUE	80	Hold
 LAD	50	Moderate Buy
-LBRT	70	Moderate Buy
+LBRT	67	Moderate Buy
 LEA	100	Hold
 LH	73	Moderate Buy
 LMND	50	Moderate Buy
@@ -1194,15 +1195,15 @@ PNFP	75	Strong Buy
 PPL	88	Strong Buy
 PRKS	38	Moderate Buy
 PSA	78	Hold
-PSX	58	Moderate Buy
+PSX	55	Moderate Buy
 Q	100	Strong Buy
 RACE	100	Strong Buy
 RC	50	Moderate Sell
-RDW.US	43	Moderate Buy
+RDW.US	50	Moderate Buy
 RES	50	Moderate Sell
 RGR	100	Moderate Buy
 RITM	100	Strong Buy
-RLJ	50	Hold
+RLJ	40	Hold
 RNGR	100	Moderate Buy
 RPC.US	100	Moderate Buy
 RSG	75	Strong Buy
@@ -1228,7 +1229,7 @@ STWD	75	Strong Buy
 SXC	100	Hold
 T.US	56	Moderate Buy
 TBBB	100	Strong Buy
-TDG	42	Moderate Buy
+TDG	45	Moderate Buy
 TECK	75	Hold
 TEX	56	Moderate Buy
 TGLS	100	Moderate Buy
@@ -1250,18 +1251,18 @@ UWMC	75	Hold
 VET.US	100	Hold
 VIK	92	Strong Buy
 VLN	100	Moderate Buy
-VMRK	33	Moderate Buy
+VMRK	43	Moderate Buy
 VRT	85	Strong Buy
 VTEX	100	Hold
 VVX	20	Hold
-WAT	79	Strong Buy
+WAT	85	Strong Buy
 WHR	33	Moderate Sell
 WM	53	Moderate Buy
 WOR	100	Moderate Buy
 WS	100	Moderate Buy
 WTRG	0	Hold
 XHR	100	Hold
-XPOF	100	Hold
+XPOF	50	Moderate Buy
 YELP	50	Hold
 YSS	38	Moderate Buy
 ZBH	63	Hold
@@ -1279,7 +1280,7 @@ PAHC	100	Moderate Buy
 PAYS	80	Strong Buy
 PCTY	100	Strong Buy
 PDSB	100	Moderate Buy
-PEP	82	Hold
+PEP	83	Hold
 PLAB	100	Moderate Buy
 PLSE	100	Strong Buy
 PMTS	100	Moderate Buy
@@ -1304,7 +1305,7 @@ IPS.PA	100	Hold
 MRN.PA	100	Moderate Buy
 OPM.PA	100	Hold
 PLX.PA	100	Hold
-RNO.PA	33	Hold
+RNO.PA	0	Hold
 SAN.PA	67	Moderate Buy
 SESG.PA	0	Hold
 SU.PA	80	Strong Buy
@@ -1369,7 +1370,7 @@ HVN.ASX	100	Hold
 IMD.ASX	50	Moderate Buy
 JBH.ASX	100	Hold
 LIC.ASX	100	Moderate Buy
-MAQ.ASX	100	Hold
+MAQ.ASX	50	Moderate Buy
 MP1.ASX	100	Strong Buy
 NAN.ASX	100	Moderate Buy
 NIC.ASX	100	Strong Buy
@@ -1432,26 +1433,26 @@ NOVN.ZU	60	Hold
 SCHP.ZU	33	Moderate Buy
 STMN.ZU	50	Moderate Buy
 ZURN.ZU	71	Hold
-ADPT	88	Strong Buy
-ABOS	40	Hold
-AAOI	80	Strong Buy
-ACDC	50	Moderate Sell
-AFRM	82	Strong Buy
-ACLS	50	Moderate Buy
-ADAM	50	Moderate Buy
 AEHR	100	Strong Buy
+ABOS	40	Hold
+AFRM	78	Strong Buy
+ACDC	100	Hold
+ACLS	50	Moderate Buy
+ADPT	88	Strong Buy
+ADAM	50	Moderate Buy
+AAOI	80	Strong Buy
 AGNC	50	Moderate Buy
 AIOT	100	Strong Buy
-ALKT	83	Hold
 AKBA	100	Strong Buy
-ALEC	50	Hold
-ALNY	78	Strong Buy
-ALXO	80	Strong Buy
 AMCX	100	Hold
+ALKT	83	Hold
+ALXO	80	Strong Buy
+ALEC	40	Hold
+ALNY	78	Strong Buy
 AMPL	75	Strong Buy
 ANDE	100	Moderate Buy
-ARHS	63	Moderate Buy
 ARRY	33	Moderate Buy
+ARHS	63	Moderate Buy
 ASML	100	Strong Buy
 ASTE	100	Moderate Buy
 ATEC	100	Strong Buy
@@ -1461,7 +1462,7 @@ AVAV	78	Strong Buy
 AVPT	44	Moderate Buy
 AYTU	100	Hold
 AGN.NV	100	Hold
-ASML.NV	91	Strong Buy
+ASML.NV	92	Strong Buy
 BFIT.NV	50	Moderate Buy
 CVC.NV	100	Strong Buy
 MT.NV	67	Moderate Buy
@@ -1479,7 +1480,7 @@ BRVE	100	Moderate Buy
 BTMD	50	Moderate Buy
 BWIN	83	Hold
 CACC	100	Hold
-CAN	100	Strong Buy
+CAN	100	Moderate Buy
 CASH	100	Moderate Buy
 CBSH	100	Hold
 CCCC	100	Strong Buy
@@ -1494,7 +1495,7 @@ CLOV	50	Moderate Buy
 CMPR	100	Moderate Buy
 COGT	82	Strong Buy
 COO	38	Moderate Buy
-CRAI	50	Moderate Buy
+CRAI	100	Moderate Buy
 CRIS	100	Moderate Buy
 CRON	100	Moderate Buy
 CRWD	91	Strong Buy
@@ -1539,7 +1540,7 @@ FTK.DE	100	Moderate Buy
 GFT.DE	50	Moderate Buy
 HAG.DE	50	Moderate Buy
 HEN3.DE	33	Moderate Buy
-IFX.DE	90	Strong Buy
+IFX.DE	92	Strong Buy
 KBX.DE	71	Moderate Buy
 LEI.DE	100	Moderate Buy
 MBB.DE	100	Hold
@@ -1612,10 +1613,10 @@ KC	100	Moderate Buy
 KLTR	100	Moderate Buy
 KURA	100	Strong Buy
 KRNY	100	Hold
-KYIV	100	Moderate Buy
+KYIV	100	Strong Buy
 LAUR	100	Moderate Buy
 LECO	80	Strong Buy
-LFTO	92	Strong Buy
+LFTO	85	Strong Buy
 LIDR	100	Moderate Buy
 LIN	100	Strong Buy
 LKFN	100	Hold
@@ -1643,7 +1644,7 @@ GEN.L	100	Strong Buy
 GLEN.L	100	Strong Buy
 GRI.L	75	Strong Buy
 HIK.L	50	Moderate Buy
-HSBA.L	30	Moderate Buy
+HSBA.L	33	Moderate Buy
 HTWS.L	100	Moderate Buy
 ICG.L	100	Strong Buy
 IMI.L	67	Moderate Buy
@@ -1652,7 +1653,7 @@ KIE.L	67	Moderate Buy
 LIO.L	100	Moderate Buy
 LSEG.L	86	Strong Buy
 MSLH.L	100	Moderate Buy
-NXT.L	50	Moderate Buy
+NXT.L	67	Moderate Buy
 OTB.L	100	Strong Buy
 PLUS.L	100	Moderate Buy
 PSON.L	100	Hold
@@ -1662,14 +1663,14 @@ SHEL.L	56	Moderate Buy
 SPX.L	75	Strong Buy
 SUNB.L	71	Moderate Buy
 TRN.L	100	Moderate Sell
-ULVR.L	50	Moderate Buy
+ULVR.L	33	Moderate Buy
 VTY.L	33	Moderate Sell
 WKP.L	100	Moderate Sell
 XPS.L	100	Strong Buy
 MCB.L	100	Moderate Buy
 BKS.L	100	Moderate Buy
 EEE.L	100	Moderate Buy
-GGP.L	80	Strong Buy
+GGP.L	100	Strong Buy
 HPOW.L	100	Moderate Buy
 KGH.L	100	Moderate Buy
 NWF.L	100	Hold
@@ -1679,7 +1680,7 @@ TRCS.L	100	Moderate Buy
 MARA	57	Moderate Buy
 MBIN	100	Moderate Buy
 MCFT	50	Moderate Buy
-MDGL	88	Strong Buy
+MDGL	89	Strong Buy
 MFIC	100	Hold
 MKSI	100	Strong Buy
 MLKN	100	Moderate Buy
@@ -1737,7 +1738,7 @@ ATMU	67	Moderate Buy
 AUB	100	Moderate Buy
 AVY	75	Strong Buy
 AXP	73	Moderate Buy
-AZZ	100	Moderate Buy
+AZZ	50	Moderate Buy
 BAH	38	Hold
 BARK	100	Moderate Buy
 BBDC	100	Strong Buy
@@ -1746,11 +1747,11 @@ BCO	100	Strong Buy
 BE	60	Moderate Buy
 BGS	100	Hold
 BHP	75	Strong Buy
-BIRK	60	Moderate Buy
+BIRK	64	Moderate Buy
 BKSY	50	Moderate Buy
 BLK	100	Strong Buy
 BMNR	100	Moderate Buy
-BORR	100	Hold
+BORR	50	Moderate Buy
 BRCC	100	Moderate Buy
 BRT	100	Hold
 BTG.US	67	Moderate Buy
@@ -1762,7 +1763,7 @@ CALY	100	Hold
 CAVA	63	Moderate Buy
 CBU	100	Hold
 CCK	50	Moderate Buy
-CDP	33	Moderate Buy
+CDP	100	Hold
 CFR	50	Moderate Buy
 CHH	50	Hold
 CIEN	75	Strong Buy
@@ -1774,11 +1775,11 @@ CNX	100	Hold
 CON.US	100	Strong Buy
 CP	72	Moderate Buy
 CPRI	67	Moderate Buy
-CRC	86	Moderate Buy
+CRC	83	Moderate Buy
 CRK	60	Moderate Sell
 CSQR	100	Strong Buy
 CTGO	100	Moderate Buy
-CTVA	83	Strong Buy
+CTVA	86	Strong Buy
 CVE	100	Strong Buy
 CWH	75	Strong Buy
 CXW	100	Moderate Buy
@@ -1786,7 +1787,7 @@ DAN	100	Moderate Buy
 DDD	100	Hold
 DELL	67	Moderate Buy
 DHI	58	Hold
-DK	43	Moderate Buy
+DK	50	Moderate Buy
 DMC	100	Hold
 DOCS	50	Moderate Buy
 DRD	100	Moderate Buy
@@ -1806,11 +1807,11 @@ ETR	80	Strong Buy
 EVR	50	Moderate Buy
 EXK	67	Moderate Buy
 FBIN	54	Moderate Buy
-FCN	50	Moderate Buy
-FE	63	Moderate Buy
+FCN	100	Hold
+FE	67	Moderate Buy
 FICO	50	Moderate Buy
 FITB	85	Strong Buy
-FMC	33	Moderate Sell
+FMC	75	Hold
 FNF	100	Moderate Buy
 FPS	88	Strong Buy
 FTV	50	Moderate Sell
@@ -1821,9 +1822,9 @@ GKOS	100	Strong Buy
 GME	100	Moderate Buy
 GNL	100	Moderate Buy
 GPMT	100	Hold
-GVA	0	Hold
 GSBD	100	Moderate Sell
-HAE	71	Moderate Buy
+GVA	0	Hold
+HAE	75	Strong Buy
 HBM	100	Strong Buy
 HE	100	Hold
 HGV	29	Moderate Buy
@@ -1832,15 +1833,15 @@ HNGE	100	Strong Buy
 HPE	43	Moderate Buy
 HRL	100	Hold
 HTH	33	Moderate Sell
-HUN	33	Moderate Sell
+HUN	50	Moderate Sell
 HYLN	100	Moderate Buy
 IBTA	80	Hold
 IE	100	Strong Buy
 INFY	33	Moderate Buy
 INTT	100	Moderate Buy
 IPI	67	Moderate Sell
-IT	75	Hold
-IVT	75	Strong Buy
+IT	86	Hold
+IVT	80	Strong Buy
 JBL	100	Strong Buy
 JHX	100	Strong Buy
 JNJ	83	Strong Buy
@@ -1851,10 +1852,10 @@ KRMN	100	Strong Buy
 KVYO	67	Moderate Buy
 LADR	50	Moderate Buy
 LCII	100	Hold
-LHX	67	Moderate Buy
+LHX	64	Moderate Buy
 LMT	47	Moderate Buy
 LOW	76	Strong Buy
-LTC.US	50	Moderate Buy
+LTC.US	33	Moderate Buy
 LUV	50	Moderate Buy
 LXU	100	Moderate Buy
 LZM	100	Moderate Buy
@@ -1866,7 +1867,7 @@ MGA	80	Hold
 MIAX	75	Strong Buy
 MLI	100	Moderate Buy
 MNSO	100	Moderate Buy
-MOS	43	Moderate Buy
+MOS	50	Hold
 MPTI	100	Moderate Buy
 MSA	50	Moderate Buy
 MSI	71	Moderate Buy
@@ -1879,17 +1880,17 @@ NFG	100	Hold
 NJR	50	Moderate Buy
 NNI	100	Hold
 NOMD	50	Moderate Buy
-NSC	36	Moderate Buy
 NPKI	100	Moderate Buy
+NSC	36	Moderate Buy
 NU	100	Moderate Buy
 NVO	33	Moderate Sell
 NWN	100	Hold
 NYT	40	Moderate Buy
 OEC	50	Moderate Sell
 OHI	57	Hold
-OLN	100	Hold
+OLN	80	Hold
 ONON	90	Strong Buy
-OPLN	100	Moderate Buy
+OPLN	100	Strong Buy
 ORCL	84	Strong Buy
 OTF	60	Moderate Buy
 OXY	38	Moderate Buy
@@ -1904,13 +1905,13 @@ PNR	63	Moderate Buy
 PRG	100	Strong Buy
 PRLB	50	Moderate Buy
 PSFE	100	Moderate Sell
-QSR	57	Moderate Buy
+QSR	63	Moderate Buy
 RAL	100	Strong Buy
 RCI	100	Strong Buy
 RH	100	Hold
 RJF	33	Moderate Buy
 RNR	69	Hold
-RPM	67	Moderate Buy
+RPM	75	Strong Buy
 RSI	86	Strong Buy
 RWT	40	Moderate Buy
 RDY	100	Hold
@@ -1918,17 +1919,17 @@ SAP	80	Strong Buy
 SBSW	100	Moderate Buy
 SDHC	100	Hold
 SHEL	33	Moderate Buy
-SJM	60	Moderate Buy
+SJM	67	Moderate Buy
 SLG	75	Hold
 SMG	100	Hold
 SN	100	Strong Buy
 SNX.US	86	Strong Buy
-SPHR	86	Strong Buy
+SPHR	88	Strong Buy
 SR	50	Moderate Buy
 SSD	33	Moderate Buy
 STC	50	Moderate Buy
 STN	86	Strong Buy
-STZ	55	Moderate Buy
+STZ	50	Moderate Buy
 SXI	100	Moderate Buy
 TAC	100	Strong Buy
 TBI	100	Moderate Buy
@@ -1940,20 +1941,20 @@ TIMB	100	Hold
 TNC	100	Moderate Buy
 TOST	56	Moderate Buy
 TRNO	100	Moderate Buy
-TS	67	Moderate Buy
+TS	80	Strong Buy
 TTAM	50	Moderate Buy
 TWLO	82	Strong Buy
-U	85	Strong Buy
+U	86	Strong Buy
 UBS	67	Moderate Buy
 UGI	100	Hold
-ULS	80	Strong Buy
+ULS	75	Strong Buy
 UNM	83	Strong Buy
 USAC	100	Hold
 UTL	100	Hold
 V	100	Strong Buy
 VFC	40	Moderate Buy
 VIPS	100	Moderate Buy
-VLO	57	Moderate Buy
+VLO	58	Moderate Buy
 VNO	75	Hold
 VRTS	33	Hold
 VTMX	100	Moderate Buy
@@ -1982,7 +1983,7 @@ ORLY	89	Strong Buy
 OTLY	50	Moderate Buy
 ZPTA	100	Moderate Buy
 PANL	100	Moderate Buy
-PAYX	91	Hold
+PAYX	90	Hold
 PCVX	88	Strong Buy
 PEBO	67	Moderate Buy
 PERI	100	Hold
@@ -2003,7 +2004,7 @@ ELIOR.PA	33	Moderate Sell
 EXENS.PA	100	Hold
 GNFT.PA	100	Moderate Buy
 MERY.PA	50	Moderate Sell
-OR.PA	67	Moderate Buy
+OR.PA	75	Moderate Buy
 RBT.PA	100	Moderate Buy
 SGO.PA	100	Strong Buy
 SPIE.PA	50	Moderate Buy
@@ -2051,7 +2052,7 @@ AGL.ASX	67	Moderate Buy
 ALX.ASX	50	Hold
 APA.ASX	50	Moderate Sell
 AX1.ASX	100	Hold
-BHP.ASX	38	Moderate Buy
+BHP.ASX	43	Moderate Buy
 CBA.ASX	100	Strong Sell
 CIA.ASX	83	Strong Buy
 CRN.ASX	100	Hold
@@ -2069,7 +2070,7 @@ PLS.ASX	33	Hold
 PRU.ASX	67	Moderate Buy
 REA.ASX	56	Hold
 RMD.ASX	50	Moderate Buy
-SGP.ASX	100	Hold
+SGP.ASX	63	Moderate Buy
 SMR.ASX	50	Moderate Buy
 SYR.ASX	100	Moderate Sell
 TNE.ASX	40	Moderate Buy
@@ -2098,7 +2099,7 @@ VCTR	40	Moderate Buy
 VERU	100	Moderate Buy
 VINP	100	Strong Buy
 VOGX	100	Moderate Buy
-VRSK	71	Moderate Buy
+VRSK	67	Moderate Buy
 VSTM	100	Strong Buy
 WAFD	100	Hold
 WEN	89	Hold
@@ -2113,38 +2114,38 @@ XXI	100	Hold
 ZBRA	50	Moderate Buy
 ZM	67	Moderate Buy
 ZYME	100	Strong Buy
-AMS.ZU	100	Strong Buy
+AMS.ZU	75	Strong Buy
 CFR.ZU	100	Strong Buy
 GALD.ZU	100	Strong Buy
 OERL.ZU	50	Moderate Buy
 SCMN.ZU	100	Moderate Sell
 SOON.ZU	100	Moderate Buy
 TECN.ZU	50	Moderate Buy
-ACET	100	Strong Buy
-ADBE	60	Hold
+ABSI	89	Strong Buy
+AFYA	100	Moderate Buy
 AAON	75	Strong Buy
 ADSK	88	Strong Buy
-AFYA	100	Moderate Buy
 AEIS	86	Strong Buy
-ABSI	89	Strong Buy
-AIP	100	Strong Buy
+ACET	100	Strong Buy
+ADBE	60	Hold
 AGNT	100	Moderate Buy
-ALLO	100	Strong Buy
+AIP	100	Strong Buy
 ALGM	91	Strong Buy
-AMD	87	Strong Buy
 ALRM	50	Moderate Buy
+ALLO	100	Strong Buy
+AMD	87	Strong Buy
 AMAL	50	Moderate Buy
-ANGI	100	Hold
 AMSC	100	Moderate Buy
+ANGI	100	Hold
+APP	79	Strong Buy
 ARCB	38	Moderate Buy
-APP	85	Strong Buy
 ASND	100	Strong Buy
 ASTH	100	Strong Buy
 ATEX	100	Strong Buy
 ATRC	100	Strong Buy
 AUPH	67	Moderate Buy
-AVGO	96	Strong Buy
 AVT.US	50	Moderate Sell
+AVGO	96	Strong Buy
 AZN	91	Strong Buy
 AKZA.NV	33	Moderate Buy
 ASRNL.NV	100	Strong Buy
@@ -2152,12 +2153,12 @@ BNJ.NV	100	Hold
 DSFIR.NV	100	Moderate Buy
 KPN.NV	100	Moderate Buy
 PRX.NV	100	Strong Buy
-UNA.NV	50	Moderate Buy
+UNA.NV	33	Moderate Buy
 WKL.NV	75	Strong Buy
 BBIO	92	Strong Buy
 BCRX	67	Moderate Buy
 BETR	100	Moderate Buy
-BIDU	50	Moderate Buy
+BIDU	33	Moderate Buy
 BLLN	88	Strong Buy
 BMEA	100	Strong Buy
 BRZE	90	Hold
@@ -2202,7 +2203,7 @@ EQPT	63	Moderate Buy
 ESTA	100	Strong Buy
 EWBC	88	Strong Buy
 EXPE	40	Moderate Buy
-FA	75	Strong Buy
+FA	67	Moderate Buy
 FCFS	100	Moderate Buy
 FFIN	100	Hold
 FISI	50	Moderate Buy
@@ -2222,14 +2223,14 @@ DBK.DE	78	Strong Buy
 DMP.DE	50	Moderate Buy
 FYB.DE	100	Strong Buy
 GLJ.DE	100	Moderate Buy
-GXI.DE	80	Hold
+GXI.DE	33	Moderate Buy
 HFG.DE	50	Moderate Sell
 HMU.DE	100	Moderate Buy
 HRPK.DE	100	Moderate Buy
 ILM1.DE	100	Strong Buy
 JEN.DE	100	Strong Buy
 LEN.DE	100	Hold
-MBG.DE	75	Hold
+MBG.DE	100	Hold
 MSFT.EUR	88	Strong Buy
 NEM.DE	67	Moderate Buy
 OEWA.DE	100	Hold
@@ -2258,7 +2259,7 @@ HALO	43	Moderate Buy
 HCAT	50	Moderate Buy
 HLMN	100	Hold
 HROW	100	Strong Buy
-HST	56	Moderate Buy
+HST	60	Moderate Buy
 HUBG	33	Moderate Buy
 HWKN	100	Moderate Buy
 0883.HK	100	Moderate Buy
@@ -2300,7 +2301,7 @@ JYNT	100	Hold
 KTOS	94	Strong Buy
 KRYS	100	Strong Buy
 KROS	50	Moderate Buy
-KRT	100	Strong Buy
+KRT	100	Moderate Buy
 KLRA	100	Strong Buy
 LEGN	63	Moderate Buy
 LFUS	100	Moderate Buy
@@ -2398,7 +2399,7 @@ NHP	33	Moderate Buy
 NMRK	100	Moderate Buy
 NRC	100	Moderate Buy
 NSSC	100	Strong Buy
-NTNX	69	Moderate Buy
+NTNX	67	Moderate Buy
 NVCR	50	Moderate Buy
 NWE	50	Moderate Buy
 NXST	100	Strong Buy
@@ -2409,17 +2410,17 @@ ACI	78	Hold
 ADC	83	Strong Buy
 AESI	33	Moderate Buy
 AGCO	55	Moderate Buy
-AGX	100	Moderate Buy
+AGX	50	Moderate Buy
 AIR.US	50	Moderate Buy
 AKR	100	Strong Buy
 ALL	44	Hold
 ALV	33	Moderate Buy
 AME	75	Strong Buy
 AMTB	50	Moderate Buy
-ANDG	57	Moderate Buy
+ANDG	50	Moderate Buy
 AORT	100	Strong Buy
-APLE	50	Moderate Buy
-ARE	75	Hold
+APLE	33	Moderate Buy
+ARE	29	Moderate Sell
 AROC	100	Moderate Buy
 ASB	75	Hold
 ASX	100	Moderate Buy
@@ -2437,10 +2438,10 @@ BHVN	50	Moderate Buy
 BJ	50	Moderate Buy
 BKTI	100	Moderate Buy
 BLND.US	80	Strong Buy
-BMO	67	Moderate Buy
+BMO	57	Moderate Buy
 BNY	55	Moderate Buy
 BOX	50	Moderate Buy
-BRX	80	Strong Buy
+BRX	67	Moderate Buy
 BTGO	100	Strong Buy
 BV.US	75	Moderate Buy
 BX	58	Moderate Buy
@@ -2452,7 +2453,7 @@ CCL	81	Strong Buy
 CDRE	100	Strong Buy
 CGAU	50	Moderate Sell
 CHPT	100	Hold
-CLF.US	80	Hold
+CLF.US	100	Hold
 CM	33	Moderate Buy
 CMP	50	Moderate Sell
 CNH.US	55	Moderate Buy
@@ -2483,17 +2484,17 @@ E	100	Hold
 ECG	100	Strong Buy
 EE	67	Moderate Buy
 EG	33	Moderate Buy
-EMN	50	Hold
+EMN	40	Hold
 ENS.US	75	Strong Buy
 EPD	56	Hold
-EQNR	50	Moderate Sell
+EQNR	33	Moderate Sell
 ES	63	Hold
-ESS	43	Moderate Buy
+ESS	50	Hold
 ETSY	44	Moderate Buy
 EVRG	67	Moderate Buy
 EXP	86	Hold
 FBK	100	Moderate Buy
-FCPT	50	Moderate Buy
+FCPT	33	Moderate Buy
 FIG	29	Moderate Buy
 FIX	88	Strong Buy
 FMS	100	Hold
@@ -2510,7 +2511,7 @@ GL	75	Strong Buy
 GNRC	73	Moderate Buy
 GOOS	40	Hold
 GPN	55	Moderate Buy
-GRDN	100	Moderate Buy
+GRDN	100	Strong Buy
 GSK	100	Moderate Sell
 HAFN	100	Moderate Buy
 HCA	33	Hold
@@ -2546,11 +2547,11 @@ LNC	50	Hold
 LPG	100	Moderate Buy
 LTH	100	Strong Buy
 LUXE	100	Moderate Buy
-LYB	60	Hold
+LYB	50	Hold
 M.US	100	Hold
 MAIR	100	Strong Buy
 MATX	100	Strong Buy
-MCD	63	Moderate Buy
+MCD	60	Moderate Buy
 MDT.US	73	Moderate Buy
 MGM	42	Hold
 MICC.US	100	Hold
@@ -2569,10 +2570,10 @@ NHI	50	Hold
 NKE	56	Hold
 NNN	75	Hold
 NPO	100	Moderate Buy
-NSP	50	Moderate Buy
+NSP	100	Moderate Buy
 NUE	100	Strong Buy
 NVR	33	Hold
-O	63	Hold
+O	67	Hold
 OFG	50	Hold
 OI	100	Moderate Buy
 OLP	50	Moderate Buy
@@ -2589,9 +2590,9 @@ PINS	47	Moderate Buy
 PLX	100	Moderate Buy
 PNW	44	Moderate Buy
 PRGO	100	Hold
-PRM	100	Moderate Buy
+PRM	100	Strong Buy
 PSN.US	78	Strong Buy
-PUMP.US	86	Strong Buy
+PUMP.US	100	Strong Buy
 QTWO	86	Strong Buy
 RAMP	100	Hold
 RCL	94	Strong Buy
@@ -2604,12 +2605,12 @@ RNST	100	Moderate Buy
 RPT	100	Moderate Buy
 RSKD	67	Moderate Buy
 RXO	27	Moderate Buy
-S.US	56	Moderate Buy
+S.US	54	Moderate Buy
 SAR.US	100	Moderate Buy
 SCCO	33	Moderate Sell
 SDRL	67	Moderate Buy
 SF.US	75	Hold
-SHO	75	Hold
+SHO	60	Hold
 SKE	100	Moderate Buy
 SLQT	100	Hold
 SMHI	100	Moderate Buy
@@ -2617,7 +2618,7 @@ SNA	100	Strong Buy
 SO	50	Hold
 SONY	100	Moderate Buy
 SPIR	100	Moderate Buy
-SRE	71	Moderate Buy
+SRE	75	Strong Buy
 SSL	100	Moderate Buy
 STDN	100	Strong Buy
 STNG	67	Moderate Buy
@@ -2630,7 +2631,7 @@ TDS	100	Strong Buy
 TFII	67	Moderate Buy
 TGT	44	Moderate Buy
 TJX	57	Moderate Buy
-TNET	33	Moderate Buy
+TNET	100	Hold
 TPB	100	Moderate Buy
 TROX	50	Moderate Sell
 TTC	50	Moderate Buy
@@ -2639,7 +2640,7 @@ UGP	50	Moderate Buy
 UNP	77	Strong Buy
 USB	64	Moderate Buy
 VAC	82	Moderate Buy
-VG	89	Strong Buy
+VG	100	Strong Buy
 VIRT	100	Moderate Buy
 VLRS	33	Moderate Buy
 VNT	75	Moderate Buy
@@ -2659,7 +2660,7 @@ YUMC	100	Moderate Buy
 ZETA.US	100	Strong Buy
 ZTS	78	Hold
 OCGN	100	Strong Buy
-OFIX	50	Moderate Buy
+OFIX	67	Moderate Buy
 OLED	25	Hold
 OMDA	100	Strong Buy
 ONEW	100	Moderate Buy
@@ -2670,7 +2671,7 @@ DIDIY	100	Moderate Buy
 PAA	45	Moderate Buy
 PATK	67	Moderate Buy
 PBLS	100	Strong Buy
-PECO	33	Moderate Buy
+PECO	29	Moderate Buy
 PESI	100	Moderate Buy
 PGC	67	Moderate Buy
 PI	86	Strong Buy
@@ -2728,7 +2729,7 @@ SNDL	100	Moderate Buy
 SOFI	57	Hold
 SPFI	100	Moderate Buy
 SPT	56	Hold
-SRRK	86	Strong Buy
+SRRK	85	Strong Buy
 STAA	50	Moderate Buy
 STLD	80	Hold
 STX.US	76	Strong Buy
@@ -2756,13 +2757,13 @@ EVN.ASX	67	Moderate Buy
 GMD.ASX	88	Strong Buy
 HLI.ASX	100	Hold
 IDX.ASX	60	Moderate Buy
-INA.ASX	33	Moderate Buy
+INA.ASX	67	Moderate Buy
 JIN.ASX	80	Strong Buy
 LLC.ASX	33	Hold
-MGR.ASX	57	Moderate Buy
+MGR.ASX	50	Moderate Buy
 MQG.ASX	50	Moderate Buy
 NEC.ASX	100	Hold
-NST.ASX	50	Moderate Buy
+NST.ASX	43	Moderate Buy
 NXT.ASX	73	Moderate Buy
 PME.ASX	100	Hold
 PWH.ASX	60	Moderate Buy
@@ -2783,7 +2784,7 @@ THRY	100	Hold
 TMCR	100	Moderate Buy
 TPST	100	Moderate Buy
 TRMB	100	Strong Buy
-TSEM	80	Strong Buy
+TSEM	83	Strong Buy
 TTD	83	Hold
 TVTX	91	Strong Buy
 TYRA	100	Strong Buy
@@ -2816,30 +2817,30 @@ PGHN.ZU	75	Hold
 SDZ.ZU	0	Hold
 SPSN.ZU	100	Moderate Buy
 TEMN.ZU	100	Moderate Buy
-ACGL	50	Moderate Buy
-ACMR	50	Moderate Buy
-ADTN	67	Moderate Buy
-AEP	45	Moderate Buy
 ABTC	100	Moderate Buy
+AEP	45	Moderate Buy
+ACGL	50	Moderate Buy
+ABAT	100	Moderate Buy
+ACMR	50	Moderate Buy
 AGEN	100	Moderate Buy
 ADEA	100	Moderate Buy
-ABAT	100	Moderate Buy
+ADTN	67	Moderate Buy
 AGYS	100	Moderate Buy
 AKTS	100	Strong Buy
 ALGN	50	Hold
-ALLT.US	100	Strong Buy
+AMGN	44	Moderate Buy
+ALLT.US	100	Moderate Buy
 ALRS	33	Moderate Buy
 AMAT	88	Strong Buy
-AMGN	44	Moderate Buy
 AMSF	50	Moderate Buy
 ANGO	100	Moderate Buy
 AOSL	33	Moderate Buy
-APLD	83	Strong Buy
-APPF	100	Strong Buy
+APLD	80	Strong Buy
 ARCC	100	Strong Buy
-ARM	94	Strong Buy
+APPF	100	Strong Buy
 ARVN	43	Moderate Buy
-ASO	50	Moderate Buy
+ARM	94	Strong Buy
+ASO	46	Moderate Buy
 ASTS	63	Moderate Buy
 ATLC	100	Moderate Buy
 ATRO	67	Moderate Buy
@@ -2847,8 +2848,8 @@ AUR	100	Hold
 AVIR	100	Hold
 AZTA	50	Moderate Buy
 AALB.NV	100	Moderate Buy
-CCEP.NV	50	Moderate Buy
 AVTX.NV	100	Moderate Buy
+CCEP.NV	50	Moderate Buy
 ECMPA.NV	100	Moderate Buy
 IMCD.NV	67	Moderate Buy
 LIGHT.NV	50	Moderate Sell
@@ -2858,7 +2859,7 @@ SHELL.NV	56	Moderate Buy
 BBNX	56	Moderate Buy
 BCYC	50	Moderate Buy
 BFC	100	Hold
-BIIB	71	Moderate Buy
+BIIB	73	Moderate Buy
 BL	75	Hold
 BLMN	100	Hold
 BMRC	75	Hold
@@ -2869,15 +2870,15 @@ BYND	100	Moderate Sell
 CAI	57	Moderate Buy
 CAR	50	Moderate Sell
 CASY	85	Strong Buy
-CCAP	33	Moderate Buy
 CCOI	33	Moderate Sell
+CCAP	33	Moderate Buy
 CDXS	75	Strong Buy
 CENX	100	Moderate Buy
 CGBD	50	Hold
 CHA	100	Moderate Buy
 CHRS	100	Moderate Buy
-CINF	50	Moderate Buy
 CLLS	50	Hold
+CINF	50	Moderate Buy
 CLSK	100	Strong Buy
 CMPX	75	Strong Buy
 COAG	100	Moderate Buy
@@ -2894,7 +2895,7 @@ DAKT	100	Moderate Buy
 DDOG	97	Strong Buy
 DGII	75	Strong Buy
 DLTR	42	Hold
-DOCU	29	Moderate Buy
+DOCU	33	Moderate Buy
 DPZ	53	Moderate Buy
 DSGX	80	Strong Buy
 DYN	100	Strong Buy
@@ -2905,7 +2906,7 @@ ENTA	100	Moderate Buy
 ERAS	80	Strong Buy
 ETON	100	Strong Buy
 EWTX	80	Strong Buy
-EXPO	67	Moderate Buy
+EXPO	50	Moderate Buy
 FANG	79	Strong Buy
 FCNCA	86	Hold
 FFIV	57	Hold
@@ -2933,7 +2934,7 @@ INH.DE	100	Moderate Buy
 JST.DE	100	Moderate Buy
 KGX.DE	80	Strong Buy
 KTN.DE	100	Moderate Buy
-LHA.DE	50	Hold
+LHA.DE	56	Hold
 MLP.DE	100	Moderate Buy
 MTX.DE	44	Moderate Buy
 NVDA.EUR	80	Strong Buy
@@ -2960,13 +2961,13 @@ HAPN	100	Moderate Buy
 HCKT	100	Moderate Buy
 HFWA	67	Moderate Buy
 HLNE	100	Strong Buy
-HON	43	Moderate Buy
+HON	50	Moderate Buy
 HSTM	80	Hold
 HUMA	60	Moderate Buy
 0902.HK	100	Strong Buy
 0992.HK	100	Moderate Buy
 1071.HK	100	Moderate Sell
-1157.HK	75	Strong Buy
+1157.HK	100	Strong Buy
 1209.HK	100	Strong Buy
 1339.HK	100	Hold
 1772.HK	100	Hold
@@ -2990,14 +2991,14 @@ INDI	67	Moderate Buy
 INMD	100	Hold
 INTC	72	Hold
 INVE	100	Hold
-IREN	86	Strong Buy
+IREN	83	Strong Buy
 ISRG	93	Strong Buy
 IVVD	100	Moderate Buy
 JANX	75	Moderate Buy
-JD.US	50	Moderate Buy
+JD.US	67	Moderate Buy
 KDP	89	Strong Buy
 KLRS	100	Moderate Buy
-KEEL	100	Strong Buy
+KEEL	100	Moderate Buy
 KALU	100	Hold
 KOPN	100	Strong Buy
 KARD	100	Strong Buy
@@ -3031,7 +3032,7 @@ GFRD.L	100	Moderate Buy
 GNC.L	100	Hold
 GSK.L	55	Hold
 HLCL.L	100	Hold
-HWDN.L	50	Moderate Buy
+HWDN.L	67	Moderate Buy
 IGG.L	100	Moderate Buy
 INF.L	100	Moderate Buy
 ITV.L	100	Hold
@@ -3049,11 +3050,11 @@ SDY.L	100	Moderate Buy
 SGE.L	67	Moderate Buy
 SN.L	50	Moderate Buy
 SRE.L	100	Strong Buy
-STAN.L	88	Strong Buy
+STAN.L	86	Strong Buy
 SVS.L	100	Moderate Buy
 THG.L	50	Moderate Buy
 TPK.L	100	Moderate Buy
-TSCO.L	75	Strong Buy
+TSCO.L	80	Strong Buy
 UU.L	100	Hold
 VOD.L	75	Moderate Sell
 WIL.L	100	Moderate Buy
@@ -3067,7 +3068,7 @@ W7L.L	100	Moderate Buy
 MAT	50	Hold
 MBUU	100	Hold
 MCHP	77	Strong Buy
-MDLZ	83	Strong Buy
+MDLZ	86	Strong Buy
 MERC	100	Hold
 MFP	100	Hold
 MGTX	100	Moderate Buy
@@ -3075,7 +3076,7 @@ MKTX	100	Hold
 MLYS	86	Strong Buy
 MNRO	100	Hold
 MORN	100	Moderate Buy
-MRCY	71	Moderate Buy
+MRCY	67	Moderate Buy
 MRX	100	Strong Buy
 MVBF	100	Moderate Buy
 ALM.MC	67	Moderate Buy
@@ -3111,8 +3112,8 @@ AEM	78	Strong Buy
 AGI	80	Strong Buy
 AHR	100	Strong Buy
 AIT	100	Strong Buy
-ALB	80	Strong Buy
-ALLE	50	Moderate Buy
+ALB	83	Strong Buy
+ALLE	40	Moderate Buy
 ALX	100	Moderate Sell
 AMG	100	Strong Buy
 AMR	100	Hold
@@ -3126,7 +3127,7 @@ ASC	100	Moderate Buy
 ATEN	80	Strong Buy
 ATO	80	Hold
 AWK	50	Hold
-AXTA	50	Moderate Buy
+AXTA	60	Moderate Buy
 B	75	Strong Buy
 BALL	67	Moderate Buy
 BB	75	Hold
@@ -3148,11 +3149,11 @@ BTI	100	Moderate Buy
 BVN	33	Moderate Buy
 BXC	100	Hold
 BYD	40	Moderate Buy
-CAG	50	Hold
+CAG	43	Moderate Sell
 CARR	56	Moderate Buy
 CC.US	80	Hold
 CCS	100	Hold
-CE	40	Moderate Buy
+CE	50	Moderate Buy
 CHCT	100	Moderate Buy
 CIM	100	Hold
 CLH	88	Strong Buy
@@ -3162,7 +3163,7 @@ CNP	50	Moderate Buy
 COF	91	Strong Buy
 COP	86	Strong Buy
 CPAY	88	Strong Buy
-CPT	33	Moderate Buy
+CPT	29	Moderate Buy
 CRM	70	Moderate Buy
 CSTM	100	Moderate Buy
 CTOS	100	Moderate Buy
@@ -3175,7 +3176,7 @@ DAVA	50	Moderate Sell
 DCI	75	Hold
 DE	58	Moderate Buy
 DHT	50	Moderate Buy
-DKS	57	Moderate Buy
+DKS	62	Moderate Buy
 DNN	100	Moderate Buy
 DVA	100	Moderate Buy
 EAF	100	Hold
@@ -3183,7 +3184,7 @@ ECL	100	Strong Buy
 EFC	100	Strong Buy
 EGHT	100	Moderate Buy
 EIX	40	Moderate Sell
-ELS	80	Strong Buy
+ELS	67	Moderate Buy
 EMR	60	Moderate Buy
 ENVA	100	Strong Buy
 EPM	100	Moderate Buy
@@ -3201,7 +3202,7 @@ FRO	67	Moderate Buy
 FTAI	100	Strong Buy
 FUL	100	Moderate Buy
 GBCI	100	Strong Buy
-GDDY	80	Strong Buy
+GDDY	67	Moderate Buy
 GENI	100	Strong Buy
 GFL	75	Moderate Buy
 GIB	40	Moderate Buy
@@ -3210,7 +3211,7 @@ GMED	88	Strong Buy
 GPOR	50	Hold
 GRND	100	Moderate Buy
 GWRE	100	Strong Buy
-HAL	79	Strong Buy
+HAL	77	Strong Buy
 HCC	33	Moderate Buy
 HEI.A	80	Hold
 HIG	91	Hold
@@ -3220,7 +3221,7 @@ HPQ	45	Moderate Sell
 HTZ	100	Hold
 IAG.US	80	Strong Buy
 ICL	100	Hold
-IFF	100	Strong Buy
+IFF	80	Moderate Buy
 IIPR	100	Moderate Buy
 INGR	100	Hold
 INVX	50	Moderate Buy
@@ -3229,8 +3230,8 @@ ITT	100	Strong Buy
 JBTM	75	Moderate Buy
 JKS	50	Moderate Buy
 KBR	50	Moderate Buy
-KEY	67	Moderate Buy
-KIM	29	Moderate Buy
+KEY	64	Moderate Buy
+KIM	75	Hold
 KMT	80	Hold
 KNX	91	Strong Buy
 KR	58	Moderate Buy
@@ -3238,7 +3239,7 @@ KSS	60	Hold
 LAW	100	Moderate Buy
 LCTX	100	Moderate Buy
 LEN.B	60	Moderate Sell
-LION	80	Strong Buy
+LION	75	Strong Buy
 LNG	100	Strong Buy
 LTM	100	Strong Buy
 LVS	64	Moderate Buy
@@ -3262,61 +3263,61 @@ NATL	100	Hold
 NEM	100	Strong Buy
 NI	100	Strong Buy
 NOAH	100	Hold
-NOV	42	Hold
+NOV	45	Moderate Buy
 NPWR	100	Moderate Buy
 NVS	67	Moderate Buy
 NXDR	100	Hold
 OBDC	83	Strong Buy
-OFRM	33	Moderate Buy
+OFRM	50	Hold
 OII	100	Hold
 OMC	100	Strong Buy
 ONTO	100	Strong Buy
 ORN	100	Moderate Buy
 OUT	100	Moderate Buy
-P	88	Strong Buy
+P	87	Strong Buy
 PANW	88	Strong Buy
 PB	43	Moderate Buy
 PBR.A	67	Moderate Buy
-PEB	43	Moderate Buy
+PEB	50	Hold
 PFSI	40	Moderate Buy
 PHIN	100	Moderate Buy
 PIPR	0	Hold
-PL	71	Moderate Buy
+PL	67	Moderate Buy
 PM	100	Strong Buy
 POR	50	Hold
 PRI	100	Hold
-PRMB	83	Strong Buy
+PRMB	86	Strong Buy
 PSO	100	Hold
 PVH	25	Hold
 QUAD.US	100	Moderate Buy
 RBA	100	Strong Buy
 RCUS	60	Moderate Buy
 REZI	100	Moderate Buy
-RHP	86	Strong Buy
+RHP	88	Strong Buy
 RL	100	Strong Buy
 ROG	100	Moderate Buy
 RRC	83	Hold
 RY	67	Moderate Buy
 SA	100	Moderate Buy
-SARO	56	Moderate Buy
+SARO	63	Moderate Buy
 SCHW	73	Moderate Buy
-SE	75	Strong Buy
+SE	80	Strong Buy
 SFBS	100	Moderate Buy
-SHW	70	Moderate Buy
+SHW	64	Moderate Buy
 SKT	71	Hold
 SLVM	75	Strong Buy
 SMP.US	100	Moderate Buy
 SNAP	85	Hold
-SOBO	38	Hold
+SOBO	33	Hold
 SPB	100	Hold
 SPNT	100	Moderate Buy
 SRFM	67	Moderate Buy
 SSMR	100	Moderate Buy
 STE	50	Moderate Buy
 STT	64	Moderate Buy
-SUI.US	50	Moderate Buy
+SUI.US	60	Moderate Buy
 SW	100	Strong Buy
-SYF	56	Moderate Buy
+SYF	63	Moderate Buy
 TAL	100	Moderate Buy
 TD	60	Moderate Buy
 TDW	100	Hold
@@ -3331,8 +3332,8 @@ TRP	78	Strong Buy
 TSLX	100	Strong Buy
 TTE	75	Strong Buy
 TX	100	Moderate Buy
-UAA	50	Hold
-UDR	50	Hold
+UAA	33	Hold
+UDR	43	Moderate Buy
 UHS	36	Moderate Buy
 UMH	100	Moderate Buy
 USFD	88	Strong Buy
@@ -3354,7 +3355,7 @@ WST	100	Strong Buy
 WU	40	Moderate Sell
 XPER	100	Moderate Buy
 XYZ	75	Strong Buy
-YMM	100	Moderate Buy
+YMM	50	Moderate Buy
 ZGN	100	Moderate Buy
 ZWS	40	Moderate Buy
 OCSL	100	Hold
@@ -3367,7 +3368,7 @@ OUST	100	Moderate Buy
 AMLIF	100	Hold
 PAAS	40	Moderate Buy
 PAX	100	Moderate Sell
-PDD	100	Moderate Buy
+PDD	67	Moderate Buy
 PEGA	40	Moderate Buy
 PETS.US	100	Moderate Sell
 PGNY	67	Moderate Buy
@@ -3377,9 +3378,9 @@ PLUG	57	Hold
 PODD	27	Moderate Buy
 POWL	100	Moderate Buy
 PRLD	100	Moderate Buy
-PRTA	0	Hold
+PRTA	67	Moderate Buy
 PSMT	100	Hold
-PTEN	63	Moderate Buy
+PTEN	71	Moderate Buy
 PVLA	100	Strong Buy
 AKE.PA	100	Hold
 BB.PA	100	Hold
@@ -3392,7 +3393,7 @@ FR.PA	100	Moderate Buy
 GET.PA	33	Moderate Buy
 LR.PA	100	Strong Buy
 MC.PA	50	Moderate Buy
-ML.PA	0	Hold
+ML.PA	50	Moderate Sell
 TE.PA	60	Moderate Buy
 VRLA.PA	100	Moderate Buy
 QBTS	100	Strong Buy
@@ -3425,7 +3426,7 @@ SOLS	67	Moderate Buy
 SPTX	100	Strong Buy
 STBA	100	Hold
 STLN	100	Moderate Buy
-SUJA	50	Moderate Buy
+SUJA	33	Hold
 SVRA	100	Strong Buy
 SYNA	100	Hold
 AFRY.ST	50	Moderate Buy
@@ -3440,7 +3441,7 @@ BOE.ASX	33	Hold
 CDA.ASX	100	Moderate Buy
 CKF.ASX	100	Moderate Buy
 COL.ASX	100	Hold
-CTD.ASX	80	Hold
+CTD.ASX	33	Moderate Buy
 DNL.ASX	40	Moderate Buy
 DXS.ASX	100	Hold
 EVT.ASX	100	Moderate Buy
@@ -3488,14 +3489,14 @@ VERX	25	Hold
 VIRC	100	Hold
 VNDA	100	Moderate Buy
 VRDN	100	Strong Buy
-VRTX	85	Strong Buy
+VRTX	86	Strong Buy
 VTRS	56	Moderate Buy
 WASH	100	Hold
 WBTN	50	Moderate Buy
 WEST	100	Strong Buy
 WRD	33	Moderate Buy
 WSFS	33	Moderate Buy
-WVE	83	Strong Buy
+WVE	86	Strong Buy
 XE	100	Strong Buy
 XRAY	56	Hold
 YORW.US	100	Hold
@@ -3510,34 +3511,34 @@ PPGN.ZU	100	Hold
 SGSN.ZU	100	Moderate Buy
 UBSG.ZU	67	Moderate Buy
 ACRS	50	Moderate Buy
-AGIO	75	Strong Buy
+ADI.US	94	Strong Buy
+ACHC	63	Moderate Buy
+ABVX	86	Strong Buy
 ADUS	100	Strong Buy
 ABCL	100	Strong Buy
-ACHC	63	Moderate Buy
-ADI.US	94	Strong Buy
-ABVX	86	Strong Buy
+AGIO	75	Strong Buy
+AHCO	100	Strong Buy
 AIRS	75	Strong Buy
 ALAB	75	Strong Buy
-AHCO	100	Strong Buy
-ALGT	60	Moderate Buy
-AMBA	50	Moderate Buy
-ALT.US	100	Moderate Buy
-AMKR	43	Moderate Buy
 ALMR	50	Moderate Buy
-ANIK	100	Moderate Buy
+ALT.US	100	Moderate Buy
+ALGT	60	Moderate Buy
+AMKR	43	Moderate Buy
+AMBA	50	Moderate Buy
 AMTX	100	Strong Buy
+ANIK	100	Moderate Buy
 APA	53	Hold
 APPN	50	Moderate Buy
-ARWR	100	Strong Buy
 ARCT	83	Strong Buy
 AROW	50	Moderate Buy
+ARWR	100	Strong Buy
 ASPI	100	Moderate Buy
 ASUR	80	Moderate Buy
 ATLX	100	Moderate Buy
-AURA	100	Strong Buy
-AXGN	100	Strong Buy
 ATTO	100	Strong Buy
+AURA	100	Strong Buy
 AVLN	100	Moderate Buy
+AXGN	100	Strong Buy
 ABN.NV	80	Strong Buy
 APAM.NV	50	Moderate Buy
 AXS.NV	100	Moderate Buy
@@ -3549,14 +3550,14 @@ BAND.US	50	Moderate Buy
 BBSI	50	Moderate Buy
 BDTX	100	Moderate Buy
 BFST	100	Moderate Buy
+BILI	67	Moderate Buy
 BLBD	100	Strong Buy
-BILI	100	Moderate Buy
 BLNK	100	Hold
 BMRN	88	Strong Buy
 BRAI	100	Moderate Buy
 BSY	78	Strong Buy
 BUSE	75	Hold
-BZ	100	Strong Buy
+BZ	100	Moderate Buy
 CAKE.US	43	Moderate Buy
 CARE	100	Moderate Buy
 CATY	75	Hold
@@ -3573,7 +3574,7 @@ CMCO	100	Hold
 CMRC	0	Hold
 COCO	100	Strong Buy
 COLB	50	Moderate Buy
-COST	78	Strong Buy
+COST	77	Strong Buy
 CRCT	100	Moderate Sell
 CRNC	50	Moderate Buy
 CRSR	67	Moderate Buy
@@ -3585,7 +3586,7 @@ DASH.US	85	Strong Buy
 DERM	100	Moderate Buy
 DH	100	Hold
 DMRA	100	Strong Buy
-DRH	40	Moderate Buy
+DRH	33	Moderate Buy
 DSP	100	Strong Buy
 EBC	100	Strong Buy
 EGBN	50	Moderate Buy
@@ -3593,7 +3594,7 @@ EMAT	100	Moderate Buy
 ENTG	78	Moderate Buy
 ERII	100	Hold
 ETOR	63	Moderate Buy
-EXC	89	Hold
+EXC	80	Hold
 EXTR	71	Moderate Buy
 FAST	56	Hold
 FDMT	88	Strong Buy
@@ -3612,10 +3613,10 @@ AG1.DE	100	Strong Buy
 ALV.DE	43	Moderate Buy
 AOF.DE	100	Hold
 B7E.DE	100	Moderate Buy
-BEI.DE	60	Moderate Sell
+BEI.DE	50	Moderate Sell
 BSL.DE	100	Moderate Buy
 DEQ.DE	100	Hold
-DHL.DE	29	Moderate Buy
+DHL.DE	38	Moderate Buy
 DOU.DE	100	Moderate Buy
 DTG.DE	67	Moderate Buy
 EVK.DE	75	Hold
@@ -3626,7 +3627,6 @@ HYQ.DE	100	Moderate Buy
 JUN3.DE	67	Moderate Buy
 KRN.DE	100	Strong Buy
 LXS.DE	40	Hold
-PSH0.DE	100	Moderate Buy
 RAW.DE	100	Hold
 SAP.DE	71	Moderate Buy
 SHL.DE	100	Hold
@@ -3653,7 +3653,7 @@ HONA	40	Moderate Buy
 HPK	100	Moderate Buy
 HRZN	50	Moderate Buy
 HTFL	80	Strong Buy
-HURN	100	Strong Buy
+HURN	100	Moderate Buy
 HYMC	100	Hold
 0700.HK	100	Moderate Buy
 0914.HK	75	Strong Buy
@@ -3741,7 +3741,7 @@ PPH.L	50	Moderate Buy
 RIO.L	44	Moderate Buy
 RPI.L	100	Moderate Buy
 RWA.L	100	Moderate Buy
-SBRY.L	67	Moderate Buy
+SBRY.L	50	Moderate Buy
 SMIN.L	80	Hold
 TCAP.L	100	Moderate Buy
 THRL.L	100	Moderate Buy
@@ -3772,7 +3772,7 @@ MGEE	33	Hold
 MIDD.US	100	Strong Buy
 MLAB	100	Moderate Buy
 MMED	88	Strong Buy
-MNST	80	Strong Buy
+MNST	82	Strong Buy
 MPAA	100	Moderate Buy
 MREO	100	Strong Buy
 MSBI	100	Hold
@@ -3814,7 +3814,7 @@ AHRT	100	Moderate Buy
 ALG	100	Hold
 ALLY	83	Strong Buy
 AM	75	Hold
-AMH	67	Moderate Buy
+AMH	71	Moderate Buy
 AMRC	67	Moderate Buy
 AMWL	100	Hold
 ANF	67	Moderate Buy
@@ -3831,7 +3831,7 @@ BA	87	Strong Buy
 BAM	56	Moderate Buy
 BBAI	100	Hold
 BBUC	67	Moderate Buy
-BCC	50	Moderate Buy
+BCC	33	Moderate Buy
 BDC	100	Strong Buy
 BEPC	100	Moderate Sell
 BFLY	100	Strong Buy
@@ -3843,7 +3843,7 @@ BN.US	100	Strong Buy
 BR	50	Moderate Buy
 BROS	100	Strong Buy
 BSBR	100	Hold
-BTU	67	Moderate Buy
+BTU	50	Moderate Buy
 BW	100	Strong Buy
 BXDC	40	Moderate Buy
 BZH	100	Hold
@@ -3860,7 +3860,7 @@ CMC	75	Strong Buy
 CNK	43	Moderate Buy
 CNQ	44	Moderate Buy
 COHR	69	Moderate Buy
-COR	75	Strong Buy
+COR	77	Strong Buy
 CPF	100	Hold
 CQP	67	Moderate Sell
 CRGY	71	Moderate Buy
@@ -3890,19 +3890,19 @@ EL	62	Moderate Buy
 ELV	70	Moderate Buy
 ENB	50	Moderate Buy
 EOG	56	Moderate Buy
-EPR	50	Moderate Buy
+EPR	40	Moderate Buy
 EQX	100	Strong Buy
 ESE	100	Moderate Buy
 ET	83	Strong Buy
 EVEX	50	Moderate Buy
 EXR	78	Strong Buy
 FBRT	50	Moderate Buy
-FDS	60	Hold
+FDS	67	Hold
 FG	100	Hold
 FINV	100	Hold
 FLO	33	Moderate Sell
 FN	83	Strong Buy
-FRT	57	Moderate Buy
+FRT	63	Moderate Buy
 FTI	90	Strong Buy
 FUN.US	56	Moderate Buy
 GEO	100	Moderate Buy
@@ -3923,7 +3923,7 @@ HLI	67	Moderate Buy
 HMC	100	Hold
 HOMB	80	Hold
 HR	50	Moderate Buy
-HSY	40	Moderate Buy
+HSY	33	Moderate Buy
 HUBB	75	Strong Buy
 HWM	90	Strong Buy
 IBM	73	Moderate Buy
@@ -3941,9 +3941,9 @@ JPM	69	Moderate Buy
 KD	100	Hold
 KEYS	100	Strong Buy
 KKR	78	Strong Buy
-KMX	100	Hold
-KO	80	Strong Buy
-KRC	50	Moderate Buy
+KMX	86	Hold
+KO	82	Strong Buy
+KRC	33	Moderate Buy
 L	100	Moderate Buy
 LAZ	33	Moderate Buy
 LDI	100	Moderate Sell
@@ -3951,19 +3951,19 @@ LEU	56	Moderate Buy
 LNN	100	Hold
 LPX	100	Strong Buy
 LU	100	Moderate Buy
-LW	50	Moderate Buy
+LW	33	Moderate Buy
 LYNX	100	Strong Buy
-MAA	43	Moderate Buy
+MAA	50	Moderate Buy
 MANE	100	Strong Buy
 MBC	100	Hold
-MCO	73	Moderate Buy
+MCO	70	Moderate Buy
 MEC	100	Strong Buy
 MFC	50	Moderate Buy
 MH	83	Strong Buy
-MKC	33	Moderate Buy
+MKC	50	Moderate Buy
 MMI	100	Moderate Sell
 MOD	29	Moderate Buy
-MPC	57	Moderate Buy
+MPC	54	Moderate Buy
 MRSH	43	Moderate Buy
 MTB	58	Hold
 MTRN	100	Moderate Buy
@@ -3993,7 +3993,7 @@ PAR	100	Hold
 PBA	38	Moderate Buy
 PCG	40	Moderate Buy
 PEG	44	Moderate Buy
-PG	70	Moderate Buy
+PG	73	Moderate Buy
 PHM	63	Moderate Buy
 PJT	50	Moderate Buy
 PLD	80	Strong Buy
@@ -4006,14 +4006,14 @@ QXO	100	Strong Buy
 RBLX	56	Moderate Buy
 RDDT	47	Moderate Buy
 RF	54	Hold
-RIG	40	Hold
+RIG	25	Hold
 RLGT	100	Moderate Buy
 RMD	83	Hold
 ROK	45	Moderate Buy
 RRX	100	Strong Buy
 RTX	67	Moderate Buy
-RYAN	64	Moderate Buy
 SAFE.US	57	Hold
+RYAN	64	Moderate Buy
 SBH	67	Moderate Buy
 SCI	100	Strong Buy
 SEAT	100	Hold
@@ -4025,7 +4025,7 @@ SMR	25	Hold
 SNDR	38	Moderate Buy
 SOC	75	Strong Buy
 SPCE	60	Hold
-SPOT	71	Moderate Buy
+SPOT	67	Moderate Buy
 STEM	33	Moderate Buy
 STUB	73	Moderate Buy
 SUN	100	Strong Buy
@@ -4038,13 +4038,13 @@ TEO	100	Moderate Buy
 TFX	60	Moderate Buy
 THG	33	Moderate Buy
 TME	100	Moderate Buy
-TNL	75	Strong Buy
+TNL	71	Moderate Buy
 TPL	100	Moderate Buy
 TRGP	100	Strong Buy
 TRTX	100	Moderate Buy
-TSM	83	Strong Buy
+TSM	86	Strong Buy
 TTI	100	Moderate Buy
-UAMY	100	Strong Buy
+UAMY	100	Moderate Buy
 UE	33	Moderate Buy
 UI	0	Hold
 UNF	100	Hold
@@ -4061,7 +4061,7 @@ WAB	50	Moderate Buy
 WCN	94	Strong Buy
 WES	75	Hold
 WHD	60	Moderate Buy
-WLK	80	Hold
+WLK	83	Hold
 WNC	100	Moderate Buy
 WRB.US	42	Hold
 WWW	67	Moderate Buy
@@ -4079,7 +4079,7 @@ WCPRF	100	Strong Buy
 PACB	40	Hold
 PCAR	63	Moderate Buy
 PDFS	80	Strong Buy
-PENG	80	Moderate Buy
+PENG	75	Moderate Buy
 PFBC	33	Moderate Buy
 PGY	100	Strong Buy
 PIII	50	Moderate Buy
@@ -4103,7 +4103,7 @@ PUB.PA	100	Moderate Buy
 RI.PA	75	Hold
 SAF.PA	67	Moderate Buy
 SCR.PA	100	Hold
-STLAP.PA	67	Moderate Sell
+STLAP.PA	83	Moderate Sell
 TEP.PA	60	Moderate Sell
 TRI.PA	100	Moderate Buy
 VCT.PA	100	Moderate Buy
@@ -4122,7 +4122,7 @@ RXST	83	Hold
 SABR	100	Hold
 SBGI	33	Hold
 SEER	100	Moderate Buy
-SFD	50	Moderate Buy
+SFD	33	Moderate Buy
 SG	60	Moderate Buy
 SHAZ	100	Strong Buy
 SHOE	100	Moderate Buy
@@ -4143,7 +4143,7 @@ SYRE	100	Strong Buy
 ALFA.ST	33	Moderate Buy
 BOL.ST	100	Moderate Buy
 CAST.ST	100	Hold
-HACK.ST	100	Moderate Buy
+HACK.ST	100	Hold
 SAND.ST	67	Moderate Buy
 SOBI.ST	75	Strong Buy
 SYNSAM.ST	100	Moderate Buy
@@ -4201,7 +4201,7 @@ UNIT	100	Hold
 UPWK	75	Hold
 USEA	100	Moderate Buy
 VANI	100	Moderate Buy
-VEON	100	Moderate Buy
+VEON	100	Strong Buy
 VFS	100	Hold
 VISN	100	Hold
 VNET	100	Moderate Buy
@@ -4210,7 +4210,7 @@ WATT	100	Moderate Buy
 WDAY	43	Moderate Buy
 WINA	100	Moderate Buy
 WLFC	100	Moderate Buy
-WW	50	Moderate Buy
+WW	100	Moderate Buy
 XEL	86	Strong Buy
 XRX	100	Moderate Sell
 YSWY	67	Moderate Buy
@@ -4220,6 +4220,6 @@ BARN.ZU	33	Moderate Sell
 DKSH.ZU	100	Hold
 GIVN.ZU	50	Moderate Buy
 LONN.ZU	100	Strong Buy
-SIKA.ZU	100	Strong Buy
+SIKA.ZU	80	Strong Buy
 SRAIL.ZU	100	Strong Sell
 UHR.ZU	100	Hold
