@@ -1,6 +1,6 @@
 # MEGASCAN YAHOO Results (aggregated from shards)
 
-Full universe: 6356 | Updated this run: 5220 | No data: 1131 | Errors: 5 | Still missing any data: 837
+Full universe: 6356 | Updated this run: 5208 | No data: 1093 | Errors: 55 | Still missing any data: 837
 
-## Errors this run (5)
-GNFT.PA, HDF.PA, IMDA.PA, LACR.PA, LNA.PA
+## Errors this run (55)
+AXIAY, BAP, BCH.US, BMI, ALTOO.PA, ALUPG.PA, ALVU.PA, AM.PA, BIM.PA, SOS.L, SAA.L, STAR.L, TFW.L, TRCS.L, SCAB.ST, SHBB.ST, SKF-B.ST, STORb.ST, VITR.ST, UPM.HE, YIT.HE, 00019.HK, 00257.HK, 00763.HK, RCP.L, RIGD.L, ROSNL.L, RTO.L, SDY.L, BBT, BCSF, BFH, BHA, BKD, JOE, LAW, LEN.B, MAN, MDU, MT.US, ORGN, OSIS, AMLIF, BIGGQ, DMKPQ, SFWL, SGRY, SLMT, SPOK, SPTX, WASH, WIMI, WLDS, XNET, YORW.US
