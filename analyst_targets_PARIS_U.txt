@@ -1,2 +1,2 @@
-UBI.PA	Ubisoft Entertainment SA	4.06	4.75	4.88	5.00	OK	TRADEABLE
-URW.PA	Unibail-Rodamco-Westfield	93.74	109.00	114.50	120.00	OK	TRADEABLE
+UBI.PA	Ubisoft Entertainment SA	4.15				NOFAQ	TRADEABLE
+URW.PA	Unibail-Rodamco-Westfield	93.90	109.00	114.50	120.00	OK	TRADEABLE
