@@ -4,13 +4,13 @@
 1193.HK	China Resources Gas Group Ltd	16.07	21.69	21.69	21.69	OK	TRADEABLE
 12.HK	Henderson Land Development Co Ltd	27.72				NOFAQ	TRADEABLE
 1209.HK	China Resources Mixc Lifestyle Services Limited	39.06	45.12	48.85	53.30	OK	TRADEABLE
-1288.HK	Agricultural Bank of China	6.41				NOFAQ	TRADEABLE
+1288.HK	Agricultural Bank of China	6.41	7.70	7.75	7.79	OK	TRADEABLE
 1299.HK	AIA Group Ltd	68.75	112.00	115.00	118.00	OK	TRADEABLE
 1308.HK	SITC International Holdings	41.00	36.10	47.66	53.40	OK	TRADEABLE
 1317.HK	China Maple Leaf Educational Systems Ltd	0.13				NOFAQ	TRADEABLE
 1318.HK	Mao Geping Cosmetics Co Ltd	55.45	73.68	86.00	102.81	OK	TRADEABLE
 1339.HK	People's Insurance Company (Group) of China	4.93	5.45	5.45	5.45	OK	TRADEABLE
-1347.HK	Hua Hong Grace Semiconductor Ltd	72.70				NOFAQ	TRADEABLE
+1347.HK	Hua Hong Grace Semiconductor Ltd	72.70	81.00	110.50	140.00	OK	TRADEABLE
 1359.HK	China Cinda Asset Management Co Ltd	0.83				NOFAQ	TRADEABLE
 1378.HK	China Hongqiao Group Ltd	17.09	26.30	26.30	26.30	OK	TRADEABLE
 1398.HK	Industrial And Commercial Bank of China	7.55	7.80	8.36	9.10	OK	TRADEABLE
