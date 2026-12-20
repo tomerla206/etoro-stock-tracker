@@ -10,7 +10,7 @@
 06060.HK	ZhongAn Online P&C Insurance	7.82				NOFAQ	TRADEABLE
 0656.HK	Fosun International	4.27				NOFAQ	TRADEABLE
 06862.HK	Haidilao International Holding	10.19				NOFAQ	TRADEABLE
-0688.HK	China Overseas Land & Investment	10.70	15.00	16.10	17.20	OK	TRADEABLE
+0688.HK	China Overseas Land & Investment	10.70	15.00	15.00	15.00	OK	TRADEABLE
 06881.HK	China Galaxy Securities Co Ltd	6.41				NOFAQ	TRADEABLE
 06886.HK	Huatai Securities Co Ltd	13.67				NOFAQ	TRADEABLE
 0700.HK	Tencent	341.00	664.00	664.00	664.00	OK	TRADEABLE

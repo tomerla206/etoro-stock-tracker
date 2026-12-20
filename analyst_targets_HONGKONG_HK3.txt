@@ -1,7 +1,7 @@
 1171.HK	Yanzhou Coal	11.88	10.00	10.00	10.00	OK	TRADEABLE
 1179.HK	H World Group Limited	41.10	54.00	54.00	54.00	OK	TRADEABLE
 1186.HK	China Railway Construction	3.88				NOFAQ	NOT_TRADEABLE
-1193.HK	China Resources Gas Group Ltd	16.10	21.69	21.69	21.69	OK	TRADEABLE
+1193.HK	China Resources Gas Group Ltd	16.10				NOFAQ	TRADEABLE
 12.HK	Henderson Land Development Co Ltd	27.30				NOFAQ	TRADEABLE
 1209.HK	China Resources Mixc Lifestyle Services Limited	38.52	45.12	49.36	53.48	OK	TRADEABLE
 1288.HK	Agricultural Bank of China	6.60	7.70	7.75	7.79	OK	TRADEABLE
