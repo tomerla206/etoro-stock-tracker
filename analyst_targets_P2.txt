@@ -35,7 +35,7 @@ PRTS	CarParts.com Inc	6.77	7.00	7.00	7.00	OK	TRADEABLE
 PRVA	Privia Health Group, Inc	26.65	26.00	30.75	33.00	OK	TRADEABLE
 PSEC	Prospect Capital Corp	1.23	1.50	1.50	1.50	OK	TRADEABLE
 PSIX	Power Solutions International Inc	36.68				NOFAQ	TRADEABLE
-PSKY	Paramount Skydance Corp	9.77	8.00	10.25	16.00	OK	TRADEABLE
+PSKY	Paramount Skydance Corp	9.77	8.00	11.00	16.00	OK	TRADEABLE
 PSMT	PriceSmart Inc	167.00	165.00	165.00	165.00	OK	TRADEABLE
 PSNL	Personalis Inc	15.27				NOFAQ	TRADEABLE
 PSNY	Polestar Automotive Holding UK PLC	2.57	5.00	5.00	5.00	OK	TRADEABLE
