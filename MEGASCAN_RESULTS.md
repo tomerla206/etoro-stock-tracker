@@ -1,7 +1,7 @@
 # MEGASCAN Results (aggregated from shards)
 
-New GREEN (yellow -> green): 0
-Lost coverage (green -> yellow): 1
-Refreshed, still green: 4235
-Still yellow, unchanged: 2120
+New GREEN (yellow -> green): 4
+Lost coverage (green -> yellow): 11
+Refreshed, still green: 4224
+Still yellow, unchanged: 2117
 Errors (0): 
