@@ -1,3 +1,3 @@
 # FUNDAMENTALS SCAN Results (aggregated from shards)
 
-Updated: 6165 | No data: 189 | Errors: 2
+Updated: 6164 | No data: 190 | Errors: 2

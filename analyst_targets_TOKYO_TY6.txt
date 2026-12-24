@@ -1,36 +1,36 @@
-8750.T	Dai-ichi Life Holdings Inc.	1750.00				NOFAQ	TRADEABLE
-8766.T	Tokio Marine Holdings Inc.	579.70				NOFAQ	TRADEABLE
-8795.T	T&D Holdings Inc.	4672.00				NOFAQ	TRADEABLE
-8801.T	Mitsui Fudosan Co. Ltd.	1612.50				NOFAQ	TRADEABLE
-8802.T	Mitsubishi Estate Co. Ltd.	4300.00				NOFAQ	TRADEABLE
-8804.T	Tokyo Tatemono Co. Ltd.	3498.00				NOFAQ	TRADEABLE
-8830.T	Sumitomo Realty & Development Co. Ltd.	3655.00				NOFAQ	TRADEABLE
-9001.T	Tobu Railway Co. Ltd.	2840.00				NOFAQ	TRADEABLE
-9005.T	Tokyu Corp.	1596.00				NOFAQ	TRADEABLE
-9007.T	Odakyu Electric Railway Co. Ltd.	1799.50				NOFAQ	TRADEABLE
-9008.T	Keio Corp.	733.50				NOFAQ	TRADEABLE
-9009.T	Keisei Electric Railway Co. Ltd.	1540.50				NOFAQ	TRADEABLE
-9020.T	East Japan Railway Co.	4040.00				NOFAQ	TRADEABLE
-9021.T	West Japan Railway Co.	3309.00				NOFAQ	TRADEABLE
-9022.T	Central Japan Railway Co.	4467.00				NOFAQ	TRADEABLE
-9064.T	Yamato Holdings Co. Ltd.	2291.50				NOFAQ	TRADEABLE
-9101.T	Nippon Yusen K.K.	6993.00				NOFAQ	TRADEABLE
-9104.T	Mitsui O.S.K. Lines Ltd.	7099.00				NOFAQ	TRADEABLE
-9107.T	Kawasaki Kisen Kaisha Ltd.	3268.00				NOFAQ	TRADEABLE
-9147.T	Nippon Express Holdings Inc	5689.00				NOFAQ	TRADEABLE
-9201.T	Japan Airlines Co. Ltd.	3673.00				NOFAQ	TRADEABLE
-9202.T	ANA Holdings Inc.	3527.00				NOFAQ	TRADEABLE
-9432.T	Nippon Telegraph and Telephone Corp.	179.40				NOFAQ	TRADEABLE
-9433.T	KDDI Corp.	2873.50				NOFAQ	TRADEABLE
-9434.T	SoftBank Corp.	249.00				NOFAQ	TRADEABLE
-9501.T	Tokyo Electric Power Company Holdings Inc.	474.50				NOFAQ	TRADEABLE
-9502.T	Chubu Electric Power Co. Inc.	2597.00				NOFAQ	TRADEABLE
-9503.T	The Kansai Electric Power Co. Inc.	2787.00				NOFAQ	TRADEABLE
-9531.T	Tokyo Gas Co. Ltd.	7169.00				NOFAQ	TRADEABLE
-9532.T	Osaka Gas Co. Ltd.	6159.00				NOFAQ	TRADEABLE
-9602.T	Toho Co. Ltd.	1882.00				NOFAQ	TRADEABLE
-9735.T	SECOM Co. Ltd.	7624.00				NOFAQ	TRADEABLE
-9766.T	Konami Group Corp.	31660.00				NOFAQ	TRADEABLE
-9843.T	Nitori Holdings Co. Ltd.	3293.00				NOFAQ	TRADEABLE
-9983.T	Fast Retailing Co. Ltd.	76970.00				NOFAQ	TRADEABLE
-9984.T	SoftBank Group Corp.	4395.00				NOFAQ	TRADEABLE
+8750.T	Dai-ichi Life Holdings Inc.	1775.50				NOFAQ	TRADEABLE
+8766.T	Tokio Marine Holdings Inc.	580.60				NOFAQ	TRADEABLE
+8795.T	T&D Holdings Inc.	4721.00				NOFAQ	TRADEABLE
+8801.T	Mitsui Fudosan Co. Ltd.	1623.00				NOFAQ	TRADEABLE
+8802.T	Mitsubishi Estate Co. Ltd.	4303.00				NOFAQ	TRADEABLE
+8804.T	Tokyo Tatemono Co. Ltd.	3528.00				NOFAQ	TRADEABLE
+8830.T	Sumitomo Realty & Development Co. Ltd.	3681.00				NOFAQ	TRADEABLE
+9001.T	Tobu Railway Co. Ltd.	2860.50				NOFAQ	TRADEABLE
+9005.T	Tokyu Corp.	1597.00				NOFAQ	TRADEABLE
+9007.T	Odakyu Electric Railway Co. Ltd.	1802.00				NOFAQ	TRADEABLE
+9008.T	Keio Corp.	729.50				NOFAQ	TRADEABLE
+9009.T	Keisei Electric Railway Co. Ltd.	1545.50				NOFAQ	TRADEABLE
+9020.T	East Japan Railway Co.	4078.00				NOFAQ	TRADEABLE
+9021.T	West Japan Railway Co.	3319.00				NOFAQ	TRADEABLE
+9022.T	Central Japan Railway Co.	4493.00				NOFAQ	TRADEABLE
+9064.T	Yamato Holdings Co. Ltd.	2330.50				NOFAQ	TRADEABLE
+9101.T	Nippon Yusen K.K.	6980.00				NOFAQ	TRADEABLE
+9104.T	Mitsui O.S.K. Lines Ltd.	7055.00				NOFAQ	TRADEABLE
+9107.T	Kawasaki Kisen Kaisha Ltd.	3234.00				NOFAQ	TRADEABLE
+9147.T	Nippon Express Holdings Inc	5719.00				NOFAQ	TRADEABLE
+9201.T	Japan Airlines Co. Ltd.	3713.00				NOFAQ	TRADEABLE
+9202.T	ANA Holdings Inc.	3561.00				NOFAQ	TRADEABLE
+9432.T	Nippon Telegraph and Telephone Corp.	179.70				NOFAQ	TRADEABLE
+9433.T	KDDI Corp.	2893.50				NOFAQ	TRADEABLE
+9434.T	SoftBank Corp.	251.00				NOFAQ	TRADEABLE
+9501.T	Tokyo Electric Power Company Holdings Inc.	489.80				NOFAQ	TRADEABLE
+9502.T	Chubu Electric Power Co. Inc.	2617.00				NOFAQ	TRADEABLE
+9503.T	The Kansai Electric Power Co. Inc.	2778.50				NOFAQ	TRADEABLE
+9531.T	Tokyo Gas Co. Ltd.	7085.00				NOFAQ	TRADEABLE
+9532.T	Osaka Gas Co. Ltd.	6165.00				NOFAQ	TRADEABLE
+9602.T	Toho Co. Ltd.	1884.50				NOFAQ	TRADEABLE
+9735.T	SECOM Co. Ltd.	7668.00				NOFAQ	TRADEABLE
+9766.T	Konami Group Corp.	32220.00				NOFAQ	TRADEABLE
+9843.T	Nitori Holdings Co. Ltd.	3279.00				NOFAQ	TRADEABLE
+9983.T	Fast Retailing Co. Ltd.	76470.00				NOFAQ	TRADEABLE
+9984.T	SoftBank Group Corp.	4450.00				NOFAQ	TRADEABLE
