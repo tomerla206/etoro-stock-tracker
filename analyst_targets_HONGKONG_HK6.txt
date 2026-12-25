@@ -1,37 +1,37 @@
-6198.HK	Qingdao Port International H	8.50				NOFAQ	TRADEABLE
-6618.HK	JD Health International Inc	36.80	60.80	60.80	60.80	OK	TRADEABLE
-669.HK	Techtronic Industries Co Ltd	134.90				NOFAQ	TRADEABLE
-6690.HK	Haier Smart Home Co Ltd	22.30	19.00	24.76	29.25	OK	TRADEABLE
+6198.HK	Qingdao Port International H	8.51				NOFAQ	TRADEABLE
+6618.HK	JD Health International Inc	37.32	60.80	60.80	60.80	OK	TRADEABLE
+669.HK	Techtronic Industries Co Ltd	136.80				NOFAQ	TRADEABLE
+6690.HK	Haier Smart Home Co Ltd	22.46	19.00	24.76	29.25	OK	TRADEABLE
 670.HK	China Eastern Airlines Corporation Limited	2.46				NOFAQ	TRADEABLE
 6806.HK	Shenwan Hongyuan Group Co Ltd	2.07				NOFAQ	TRADEABLE
-6818.HK	China Everbright Bank Company Limited	2.92	2.20	2.75	3.30	OK	TRADEABLE
-6936.HK	SF Holding Co Ltd	30.34				NOFAQ	TRADEABLE
-6969.HK	Smoore International Holdings Limited	7.44	10.00	11.05	12.09	OK	TRADEABLE
-6990.HK	Sichuan Kelun Biotech Biopharmaceutical Co Ltd	439.80	526.00	580.51	645.62	OK	TRADEABLE
-7489.HK	VOYAH Automobile Technology Co Ltd	1.14	1.70	1.70	1.70	OK	NOT_TRADEABLE
-778.HK	Fortune Real Estate Investment Trust	4.42				NOFAQ	TRADEABLE
-780.HK	Tongcheng Travel Holdings Lt	8.62				NOFAQ	TRADEABLE
-788.HK	China Tower Corp Ltd	8.88				NOFAQ	TRADEABLE
+6818.HK	China Everbright Bank Company Limited	2.96	2.20	2.75	3.30	OK	TRADEABLE
+6936.HK	SF Holding Co Ltd	30.70				NOFAQ	TRADEABLE
+6969.HK	Smoore International Holdings Limited	7.47	10.00	11.05	12.09	OK	TRADEABLE
+6990.HK	Sichuan Kelun Biotech Biopharmaceutical Co Ltd	442.20	526.00	580.51	645.62	OK	TRADEABLE
+7489.HK	VOYAH Automobile Technology Co Ltd	1.19	1.70	1.70	1.70	OK	NOT_TRADEABLE
+778.HK	Fortune Real Estate Investment Trust	4.43				NOFAQ	TRADEABLE
+780.HK	Tongcheng Travel Holdings Lt	8.61				NOFAQ	TRADEABLE
+788.HK	China Tower Corp Ltd	8.86				NOFAQ	TRADEABLE
 823.HK	Link REIT	39.38				NOFAQ	TRADEABLE
-83.HK	Sino Land Co Ltd	10.38				NOFAQ	TRADEABLE
-836.HK	China Resources Power Holdings Company Limited	19.87				NOFAQ	TRADEABLE
-874.HK	Guangzhou Baiyunshan Pharmaceutical Holdings Co Ltd	12.42				NOFAQ	TRADEABLE
-960.HK	Longfor Group Holdings Ltd	3.46				NOFAQ	TRADEABLE
-9618.HK	JD.com Inc	107.00	164.00	164.00	164.00	OK	TRADEABLE
-9626.HK	Bilibili IncClass Z	102.70	181.00	181.00	181.00	OK	TRADEABLE
-9633.HK	Nongfu Spring Co Ltd	48.46	45.00	49.81	54.00	OK	TRADEABLE
-9658.HK	Super Hi International Holding Ltd	7.96				NOFAQ	NOT_TRADEABLE
-9660.HK	Horizon Robotics Inc	3.54	4.50	7.10	10.50	OK	TRADEABLE
-9696.HK	Tianqi Lithium Corp H	20.16	21.40	21.40	21.40	OK	TRADEABLE
-9863.HK	Zhejiang Leapmotor Technologies Ltd	28.54	50.00	51.85	53.70	OK	TRADEABLE
-9866.HK	NIO Inc Class A	21.42	6.00	27.63	43.00	OK	TRADEABLE
-9868.HK	XPeng Inc	38.38	35.00	52.80	70.00	OK	TRADEABLE
-9888.HK	Baidu Inc	62.55	126.00	126.00	126.00	OK	TRADEABLE
-9896.HK	Miniso Group Holding Ltd	19.10	15.20	27.01	36.39	OK	TRADEABLE
-9901.HK	New Oriental Education & Tec	35.74	42.83	54.63	66.27	OK	TRADEABLE
-991.HK	Datang Intl Power Gen Co H	2.47				NOFAQ	TRADEABLE
-9926.HK	Akeso Inc	81.65	104.00	106.30	108.60	OK	TRADEABLE
-9961.HK	Trip.com Group Limited	338.40	451.00	451.00	451.00	OK	TRADEABLE
-9988.HK	Alibaba Group Holding Ltd (Hong Kong)	83.85	156.00	156.00	156.00	OK	TRADEABLE
-9992.HK	Pop Mart International Group Limited	141.60	132.00	132.00	132.00	OK	TRADEABLE
-9999.HK	NetEase Inc	176.00	237.00	237.00	237.00	OK	TRADEABLE
+83.HK	Sino Land Co Ltd	10.44				NOFAQ	TRADEABLE
+836.HK	China Resources Power Holdings Company Limited	20.02				NOFAQ	TRADEABLE
+874.HK	Guangzhou Baiyunshan Pharmaceutical Holdings Co Ltd	12.40				NOFAQ	TRADEABLE
+960.HK	Longfor Group Holdings Ltd	3.44				NOFAQ	TRADEABLE
+9618.HK	JD.com Inc	107.10	164.00	164.00	164.00	OK	TRADEABLE
+9626.HK	Bilibili IncClass Z	101.60	181.00	181.00	181.00	OK	TRADEABLE
+9633.HK	Nongfu Spring Co Ltd	48.48	45.00	49.81	54.00	OK	TRADEABLE
+9658.HK	Super Hi International Holding Ltd	7.95				NOFAQ	NOT_TRADEABLE
+9660.HK	Horizon Robotics Inc	3.62	4.50	7.62	10.50	OK	TRADEABLE
+9696.HK	Tianqi Lithium Corp H	20.22	21.40	21.40	21.40	OK	TRADEABLE
+9863.HK	Zhejiang Leapmotor Technologies Ltd	28.68	50.00	51.85	53.70	OK	TRADEABLE
+9866.HK	NIO Inc Class A	20.70	6.00	27.30	43.00	OK	TRADEABLE
+9868.HK	XPeng Inc	38.36	35.00	52.80	70.00	OK	TRADEABLE
+9888.HK	Baidu Inc	62.05	126.00	126.00	126.00	OK	TRADEABLE
+9896.HK	Miniso Group Holding Ltd	18.78	15.20	27.01	36.39	OK	TRADEABLE
+9901.HK	New Oriental Education & Tec	35.20	42.83	53.98	66.27	OK	TRADEABLE
+991.HK	Datang Intl Power Gen Co H	2.49				NOFAQ	TRADEABLE
+9926.HK	Akeso Inc	82.15	104.00	106.30	108.60	OK	TRADEABLE
+9961.HK	Trip.com Group Limited	337.40	451.00	451.00	451.00	OK	TRADEABLE
+9988.HK	Alibaba Group Holding Ltd (Hong Kong)	83.65	156.00	156.00	156.00	OK	TRADEABLE
+9992.HK	Pop Mart International Group Limited	141.30	132.00	132.00	132.00	OK	TRADEABLE
+9999.HK	NetEase Inc	176.10	237.00	237.00	237.00	OK	TRADEABLE
