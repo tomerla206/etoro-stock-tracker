@@ -1,9 +1,9 @@
 NAB.ASX	National Australia Bank Limited	35.87	27.00	37.14	45.00	OK	TRADEABLE
 NAN.ASX	Nanosonics Limited	3.12	3.50	3.50	3.50	OK	TRADEABLE
 NCK.ASX	Nick Scali Ltd	12.92	11.30	13.73	16.00	OK	TRADEABLE
-NEC.ASX	Nine Entertainment Co. Holdings Limited	0.89				NOFAQ	TRADEABLE
+NEC.ASX	Nine Entertainment Co. Holdings Limited	0.89	0.83	0.92	1.00	OK	TRADEABLE
 NEU.ASX	Neuren Pharmaceuticals Ltd	22.37	24.70	26.23	27.80	OK	TRADEABLE
-NHC.ASX	New Hope Corporation Limited	5.78	4.25	4.67	5.10	OK	TRADEABLE
+NHC.ASX	New Hope Corporation Limited	5.78	4.25	4.25	4.25	OK	TRADEABLE
 NHF.ASX	nib holdings limited	7.21	6.85	7.11	7.40	OK	TRADEABLE
 NIC.ASX	Nickel Industries Limited	0.57	0.90	1.05	1.20	OK	TRADEABLE
 NSR.ASX	National Storage REIT	2.790				NOFAQ	NOT_TRADEABLE

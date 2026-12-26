@@ -1,6 +1,6 @@
 # MEGASCAN YAHOO Results (aggregated from shards)
 
-Full universe: 6356 | Updated this run: 5303 | No data: 1022 | Errors: 31 | Still missing any data: 837
+Full universe: 6356 | Updated this run: 5150 | No data: 1163 | Errors: 43 | Still missing any data: 837
 
-## Errors this run (31)
-ACEL, ACRE, ADNT, AGM, ALH, TG, TRU.US, USPH, VLGDF, VVV.US, WHK, HOLN.ZU, NESN.ZU, ROP.ZU, SLHN.ZU, SREN.ZU, XVIVO.ST, AGL.ASX, ALX.ASX, APA.ASX, AX1.ASX, MGTX, MRCY, MTC, MVBF, ALM.MC, ALDLT.PA, ALECO.PA, ALESE.PA, ALFRE.PA, ALGIR.PA
+## Errors this run (43)
+FLO.L, GFIN.L, HCM.L, INDI.L, KETL.L, ALLAN.PA, ALMCP.PA, ALMLB.PA, ALNOV.PA, ALODC.PA, PBEE.L, PRU.L, RCH.L, RHIM.L, SBID.L, KGS.US, KWR, LCLN, M.US, MAIR, RDZN, RELL, SBCF, SFTGQ, SPFI, STAA, PSDL.L, PZC.L, RIO.L, RWA.L, SBRY.L, THG, TXNM, UE, VIV.US, WRB.US, XZO, ZIMMER-CVR, TOP.US, TRDA, TRNS, TTEK, 1332.T
