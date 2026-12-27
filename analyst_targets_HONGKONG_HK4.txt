@@ -8,7 +8,7 @@
 1958.HK	BAIC Motor Corp Ltd	0.45	0.70	0.73	0.76	OK	TRADEABLE
 1966.HK	China SCE Property Holdings Ltd	0.01				NOFAQ	TRADEABLE
 1988.HK	China Minsheng Bank	3.13				NOFAQ	TRADEABLE
-1997.HK	Wharf Real Estate Investment Co Ltd	33.12	36.00	36.00	36.00	OK	TRADEABLE
+1997.HK	Wharf Real Estate Investment Co Ltd	33.12				NOFAQ	TRADEABLE
 200.HK	Melco International Development Ltd	1.85				NOFAQ	TRADEABLE
 2007.HK	Country Garden	0.09				NOFAQ	TRADEABLE
 2013.HK	Weimob Inc	0.49	0.65	0.76	0.86	OK	TRADEABLE

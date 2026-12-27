@@ -12,7 +12,7 @@ SB	Safe Bulkers Inc	8.48			NOFAQ	TRADEABLE
 SBDS	Solo Brands Inc	3.55			NOFAQ	NOT_TRADEABLE
 SBH	Sally Beauty Holdings Inc.	17.11	19.00	21.33	23.00	OK	TRADEABLE
 SBMT	Silver Bow Mining Corp	8.91			NOFAQ	TRADEABLE
-SBS	Cia de Saneamento Basico do Estado de Sao Paulo-ADR	4.89	5.73	5.73	5.73	OK	TRADEABLE
+SBS	Cia de Saneamento Basico do Estado de Sao Paulo-ADR	4.89	5.84	5.84	5.84	OK	TRADEABLE
 SBSI	Southside Bancshares Inc	28.70	36.00	36.00	36.00	OK	TRADEABLE
 SBSW	Sibanye Stillwater Ltd-ADR	7.94	11.50	13.25	15.00	OK	TRADEABLE
 SCCO	Southern Copper Corp	142.69	151.00	157.00	160.00	OK	TRADEABLE
