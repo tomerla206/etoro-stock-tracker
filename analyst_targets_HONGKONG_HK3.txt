@@ -10,7 +10,7 @@
 1317.HK	China Maple Leaf Educational Systems Ltd	0.13				NOFAQ	TRADEABLE
 1318.HK	Mao Geping Cosmetics Co Ltd	54.75	73.68	86.00	102.81	OK	TRADEABLE
 1339.HK	People's Insurance Company (Group) of China	5.24	5.45	5.45	5.45	OK	TRADEABLE
-1347.HK	Hua Hong Grace Semiconductor Ltd	67.60	81.00	110.50	140.00	OK	TRADEABLE
+1347.HK	Hua Hong Grace Semiconductor Ltd	67.60				NOFAQ	TRADEABLE
 1359.HK	China Cinda Asset Management Co Ltd	0.84				NOFAQ	TRADEABLE
 1378.HK	China Hongqiao Group Ltd	17.03	26.30	26.30	26.30	OK	TRADEABLE
 1398.HK	Industrial And Commercial Bank of China	7.98	8.02	8.54	9.10	OK	TRADEABLE
