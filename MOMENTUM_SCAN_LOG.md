@@ -1,8 +1,8 @@
 # MOMENTUM SCAN progress
 
-Done: 2736 / 2736
+Done: 2734 / 2734
 
-Elapsed: 0.5 min | Rate: 94.38/s | ETA: 0.0 min
+Elapsed: 1.1 min | Rate: 40.25/s | ETA: 0.0 min
 
-Updated: 2691
+Updated: 2689
 No data: 45
