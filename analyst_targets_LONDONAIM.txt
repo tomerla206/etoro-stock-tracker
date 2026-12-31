@@ -51,11 +51,11 @@ FUM.L	Futura Medical Plc	0.20				NOFAQ	TRADEABLE
 GATC.L	Gattaca Plc	185.00				NOFAQ	TRADEABLE
 GFIN.L	Gfinity Plc	26.00				NOFAQ	NOT_TRADEABLE
 GFM.L	Griffin Mining Ld	307.50				NOFAQ	TRADEABLE
-GGP.L	Greatland Resources Ltd	555.50	560.52	675.68	833.13	OK	TRADEABLE
+GGP.L	Greatland Resources Ltd	555.50	561.80	677.23	835.05	OK	TRADEABLE
 GHH.L	Gooch & Housego Plc	1225.00				NOFAQ	TRADEABLE
 GMR.L	Gaming Realms Plc	28.30				NOFAQ	TRADEABLE
 GTLY.L	Gateley (Holdings) Plc	74.00				NOFAQ	TRADEABLE
-HCM.L	Hutchmed (China) Limited	215.00	256.34	337.13	432.41	OK	TRADEABLE
+HCM.L	Hutchmed (China) Limited	215.00	256.64	337.52	432.91	OK	TRADEABLE
 HE1.L	Helium One Global Ltd	0.26				NOFAQ	TRADEABLE
 HPOW.L	H-Power PLC	7.86	25.00	25.00	25.00	OK	TRADEABLE
 HSP.L	Hargreaves Services Plc	916.00				NOFAQ	TRADEABLE
@@ -92,7 +92,7 @@ OBD.L	Oxford Biodynamics Plc	0.09				NOFAQ	TRADEABLE
 OPG.L	Opg Power Ventures Plc	5.491				NOFAQ	NOT_TRADEABLE
 ORCP.L	Oracle Power Plc	0.04				NOFAQ	TRADEABLE
 ORR.L	Oriole Resources Plc	0.23				NOFAQ	TRADEABLE
-PANR.L	Pantheon Resources Plc	6.77	40.00	40.00	40.00	OK	TRADEABLE
+PANR.L	Pantheon Resources Plc	6.77				NOFAQ	TRADEABLE
 PGH.L	Personal Group Holdings Plc	410.00				NOFAQ	TRADEABLE
 PHE.L	Powerhouse Energy Group Plc	0.09				NOFAQ	TRADEABLE
 POLB.L	Poolbeg Pharma Plc	4.25				NOFAQ	TRADEABLE

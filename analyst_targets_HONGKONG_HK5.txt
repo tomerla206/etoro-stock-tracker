@@ -1,39 +1,39 @@
-288.HK	WH Group Ltd	7.01				NOFAQ	TRADEABLE
-2883.HK	China Oilfield	7.33	10.96	10.96	10.96	OK	TRADEABLE
-2899.HK	Zijin Mining	24.20	39.80	43.90	48.00	OK	TRADEABLE
-291.HK	China Resources Beer (Holdings) Company Limited	23.56				NOFAQ	TRADEABLE
-293.HK	Cathay Pacific Airways	14.77				NOFAQ	TRADEABLE
-3.HK	Hong Kong & China Gas Co Ltd	7.33				NOFAQ	TRADEABLE
-300.HK	Midea Group Co Ltd	105.60				NOFAQ	TRADEABLE
-316.HK	Orient Overseas International Ltd	152.40				NOFAQ	TRADEABLE
-3311.HK	China State Construction Int	9.37	7.00	9.45	10.84	OK	TRADEABLE
-3323.HK	China National Building Material	2.65	4.15	4.15	4.15	OK	TRADEABLE
-3328.HK	Bank of Communications	8.80	9.00	9.00	9.00	OK	TRADEABLE
-3347.HK	Hangzhou Tigermed Consulting Co Ltd	31.98	52.60	54.30	56.00	OK	TRADEABLE
-341.HK	Cafe de Coral Holdings Ltd	5.87				NOFAQ	TRADEABLE
-358.HK	Jiangxi Copper Co Ltd H	19.72				NOFAQ	TRADEABLE
-3606.HK	Fuyao Glass Industry Group H	53.45	50.00	66.83	78.00	OK	TRADEABLE
-3618.HK	Chongqing Rural Commercial Bank Co Ltd	6.58	8.37	8.51	8.65	OK	TRADEABLE
-3692.HK	Hansoh Pharmaceutical Group	32.46	44.00	48.00	52.00	OK	TRADEABLE
-3750.HK	Contemporary Amperex Technology Co Limited	302.00	345.00	345.00	345.00	OK	TRADEABLE
-3759.HK	Pharmaron Beijing Co Ltd	36.76	36.40	39.43	46.60	OK	TRADEABLE
+288.HK	WH Group Ltd	7.28				NOFAQ	TRADEABLE
+2883.HK	China Oilfield	7.45	10.96	10.96	10.96	OK	TRADEABLE
+2899.HK	Zijin Mining	24.50	39.80	43.90	48.00	OK	TRADEABLE
+291.HK	China Resources Beer (Holdings) Company Limited	24.50				NOFAQ	TRADEABLE
+293.HK	Cathay Pacific Airways	14.94				NOFAQ	TRADEABLE
+3.HK	Hong Kong & China Gas Co Ltd	7.29				NOFAQ	TRADEABLE
+300.HK	Midea Group Co Ltd	105.50				NOFAQ	TRADEABLE
+316.HK	Orient Overseas International Ltd	159.20				NOFAQ	TRADEABLE
+3311.HK	China State Construction Int	9.90	7.00	9.45	10.84	OK	TRADEABLE
+3323.HK	China National Building Material	2.70	4.15	4.15	4.15	OK	TRADEABLE
+3328.HK	Bank of Communications	8.90	9.00	9.00	9.00	OK	TRADEABLE
+3347.HK	Hangzhou Tigermed Consulting Co Ltd	29.02	52.60	54.30	56.00	OK	TRADEABLE
+341.HK	Cafe de Coral Holdings Ltd	5.86				NOFAQ	TRADEABLE
+358.HK	Jiangxi Copper Co Ltd H	20.08				NOFAQ	TRADEABLE
+3606.HK	Fuyao Glass Industry Group H	55.75	50.00	66.83	78.00	OK	TRADEABLE
+3618.HK	Chongqing Rural Commercial Bank Co Ltd	6.63	8.37	8.51	8.65	OK	TRADEABLE
+3692.HK	Hansoh Pharmaceutical Group	33.38	44.00	48.00	52.00	OK	TRADEABLE
+3750.HK	Contemporary Amperex Technology Co Limited	313.00	345.00	345.00	345.00	OK	TRADEABLE
+3759.HK	Pharmaron Beijing Co Ltd	36.94	36.40	39.43	46.60	OK	TRADEABLE
 3800.HK	GCL Technology Holdings Ltd	0.38	1.63	1.63	1.63	OK	TRADEABLE
-3808.HK	Sinotruk Hong Kong Ltd	38.90	50.00	52.50	55.00	OK	TRADEABLE
-3888.HK	Kingsoft Corp Ltd	19.30	30.00	31.00	33.00	OK	TRADEABLE
-3898.HK	Zhuzhou CRRC Times Electri H	33.40	35.00	38.00	41.00	OK	TRADEABLE
-3958.HK	Orient Securities Company Limited	4.80				NOFAQ	TRADEABLE
-3968.HK	China Merchants Bank	54.65	63.00	65.50	68.00	OK	TRADEABLE
-3969.HK	China Railway Signal & Com H	3.00				NOFAQ	TRADEABLE
-3988.HK	Bank of China	6.13	7.10	7.10	7.10	OK	TRADEABLE
-3996.HK	China Energy Engineering Corp Limited	0.92				NOFAQ	TRADEABLE
-3998.HK	Bosideng Intl Hldgs Ltd	4.70	5.07	5.32	5.65	OK	TRADEABLE
+3808.HK	Sinotruk Hong Kong Ltd	39.18	50.00	52.50	55.00	OK	TRADEABLE
+3888.HK	Kingsoft Corp Ltd	19.26	30.00	31.00	33.00	OK	TRADEABLE
+3898.HK	Zhuzhou CRRC Times Electri H	33.60	35.00	38.00	41.00	OK	TRADEABLE
+3958.HK	Orient Securities Company Limited	4.82				NOFAQ	TRADEABLE
+3968.HK	China Merchants Bank	55.45	63.00	65.50	68.00	OK	TRADEABLE
+3969.HK	China Railway Signal & Com H	3.12				NOFAQ	TRADEABLE
+3988.HK	Bank of China	6.19	7.10	7.10	7.10	OK	TRADEABLE
+3996.HK	China Energy Engineering Corp Limited	0.94				NOFAQ	TRADEABLE
+3998.HK	Bosideng Intl Hldgs Ltd	4.82	5.07	5.32	5.65	OK	TRADEABLE
 4.HK	Wharf Holdings Ltd	25.90				NOFAQ	TRADEABLE
-6030.HK	CITIC Securities Co Ltd	20.06	31.27	31.27	31.27	OK	TRADEABLE
-6055.HK	China Tobacco International HK Co Ltd	22.88	30.00	37.00	44.00	OK	TRADEABLE
-6066.HK	CSC Financial Co Ltd	9.34				NOFAQ	TRADEABLE
-6099.HK	China Merchants Securities Co	11.73	13.50	13.50	13.50	OK	TRADEABLE
-6160.HK	BeiGene Ltd	272.20	281.00	352.80	529.00	OK	TRADEABLE
-6178.HK	Everbright Securities Company Limited	5.96				NOFAQ	TRADEABLE
-6181.HK	Laopu Gold Co Ltd	239.00	235.00	351.84	450.00	OK	TRADEABLE
-6185.HK	CanSino Biologics Inc	19.63	43.00	44.55	46.10	OK	TRADEABLE
-6186.HK	China Feihe Ltd	3.11	5.40	5.40	5.40	OK	TRADEABLE
+6030.HK	CITIC Securities Co Ltd	20.20	31.27	31.27	31.27	OK	TRADEABLE
+6055.HK	China Tobacco International HK Co Ltd	23.04	30.00	37.00	44.00	OK	TRADEABLE
+6066.HK	CSC Financial Co Ltd	9.43				NOFAQ	TRADEABLE
+6099.HK	China Merchants Securities Co	11.90	13.50	13.50	13.50	OK	TRADEABLE
+6160.HK	BeiGene Ltd	288.80	281.00	352.80	529.00	OK	TRADEABLE
+6178.HK	Everbright Securities Company Limited	6.03				NOFAQ	TRADEABLE
+6181.HK	Laopu Gold Co Ltd	237.20	235.00	351.84	450.00	OK	TRADEABLE
+6185.HK	CanSino Biologics Inc	19.52	43.00	44.55	46.10	OK	TRADEABLE
+6186.HK	China Feihe Ltd	3.10	5.40	5.40	5.40	OK	TRADEABLE
