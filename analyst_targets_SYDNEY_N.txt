@@ -4,7 +4,7 @@ NCK.ASX	Nick Scali Ltd	12.82	11.30	13.73	16.00	OK	TRADEABLE
 NEC.ASX	Nine Entertainment Co. Holdings Limited	0.89	0.83	0.92	1.00	OK	TRADEABLE
 NEU.ASX	Neuren Pharmaceuticals Ltd	21.89	24.70	26.23	27.80	OK	TRADEABLE
 NHC.ASX	New Hope Corporation Limited	5.64	4.25	4.67	5.10	OK	TRADEABLE
-NHF.ASX	nib holdings limited	7.22	6.85	7.11	7.40	OK	TRADEABLE
+NHF.ASX	nib holdings limited	7.22	6.85	7.32	8.15	OK	TRADEABLE
 NIC.ASX	Nickel Industries Limited	0.55	0.90	1.05	1.20	OK	TRADEABLE
 NSR.ASX	National Storage REIT	2.790				NOFAQ	NOT_TRADEABLE
 NST.ASX	Northern Star Resources Limited	23.12	22.50	26.54	30.35	OK	TRADEABLE
